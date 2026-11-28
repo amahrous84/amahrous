@@ -1,2 +1,2 @@
-pipeline/specs/tambora-1815.json
-# 2026-11-27
+pipeline/specs/sumatra-2004.json
+# 2026-11-28

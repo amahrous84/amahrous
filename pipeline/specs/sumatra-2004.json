@@ -1,0 +1,27 @@
+{
+ "slug": "sumatra-2004",
+ "note": "Code-rendered by pipeline/anim_sumatra.py; only the voice lines are fetched.",
+ "voice": "ElevenLabs Liam (TX3LPaxmHKxFdv7VOQHJ), eleven_v4",
+ "segments": [
+  {
+   "text": "The seafloor split for thirteen hundred kilometers!",
+   "audio": "pipeline/free/audio/sumatra-2004/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/LT6vsQosxiNUMoIbsaPn/UiFbrGsYqMWj6CgESgxZ/content.mp3?Expires=1795885200&KeyName=assets-cdn-key-1&Signature=9Zpxiae_VD_n-3PcA6Ba7m8cKbM="
+  },
+  {
+   "text": "In two thousand four, the seafloor off Sumatra tore open, and the crack kept racing north.",
+   "audio": "pipeline/free/audio/sumatra-2004/02.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/FjjEPLfbnIoNX2N8z7FB/Synv21KJkOyOnQ6ZM9zm/content.mp3?Expires=1795885200&KeyName=assets-cdn-key-1&Signature=UPZPVVShjW9uwMuewERvkE7xOow="
+  },
+  {
+   "text": "Thirteen hundred kilometers, in minutes!",
+   "audio": "pipeline/free/audio/sumatra-2004/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/CO33NFkckdKghtT5FuBH/RpjwZu6xlNPPkdzgwvde/content.mp3?Expires=1795885200&KeyName=assets-cdn-key-1&Signature=7bYfYwfylT-pwpekYlf1SJiuH5Q="
+  },
+  {
+   "text": "Its tsunami killed about two hundred twenty-eight thousand people in fourteen countries.",
+   "audio": "pipeline/free/audio/sumatra-2004/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/uaBgNcvuDpzskAHJclGc/zj9TLGidFeNOLvLECBFj/content.mp3?Expires=1795885200&KeyName=assets-cdn-key-1&Signature=DheM3cRSq-ZkFZeJhZsoOpGB2qA="
+  }
+ ]
+}
