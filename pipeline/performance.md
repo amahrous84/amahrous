@@ -140,3 +140,10 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Deep read (publish/done/2026-11-27-deep.json; Carrington not in analytics yet):
   - Chicxulub (29xz9i0_0Tc, 19.4 s): stayed 43%, avg viewed 86%, early relative retention 0.50-0.58, shares 0, comments 0, search 68 (5%).
   - Valdivia: 4,497 in analytics, stayed 45%, avg viewed 95%, early 0.56-0.61, shares 0, 2 subs, search 1,215 (27%). Still growing through search.
+
+## 2026-11-28
+- Published at the 5:48 pm Riyadh run: The 2004 Earthquake That Split the Seafloor for 1,300 km, 19.6 s, https://youtu.be/QCr5fCU7keQ, thumbnail set.
+- What changed today: a line that grows (the rupture racing north) instead of a ring, on a real map with the whole rupture dashed in red from frame 0; the map shakes while the crack grows.
+- Live counts (publish/done/2026-11-28-stats.json): Tambora 1,042 after about 24 h; Chelyabinsk 1,179 (2 days); Carrington 49; Chicxulub 1,472; Valdivia 6,419 (still climbing through search).
+- Deep read (publish/done/2026-11-28-deep.json; Chelyabinsk not in analytics yet):
+  - Carrington (fBlEp2BYCvA): 42 views, only 22 from the Shorts feed and 17 from search, so the feed never gave it a test batch. Of those viewers, stayed 52%, avg viewed 77%, early relative retention 0.50-0.60, shares 0, comments 0. Likely cause is the dark, map-only first frame, or the topic. Avoid dark night scenes in frame 0.
