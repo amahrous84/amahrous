@@ -147,3 +147,10 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Live counts (publish/done/2026-11-28-stats.json): Tambora 1,042 after about 24 h; Chelyabinsk 1,179 (2 days); Carrington 49; Chicxulub 1,472; Valdivia 6,419 (still climbing through search).
 - Deep read (publish/done/2026-11-28-deep.json; Chelyabinsk not in analytics yet):
   - Carrington (fBlEp2BYCvA): 42 views, only 22 from the Shorts feed and 17 from search, so the feed never gave it a test batch. Of those viewers, stayed 52%, avg viewed 77%, early relative retention 0.50-0.60, shares 0, comments 0. Likely cause is the dark, map-only first frame, or the topic. Avoid dark night scenes in frame 0.
+
+## 2026-11-29
+- Published at the 5:48 pm Riyadh run: The Biggest Landslide Ever Recorded: Mount St. Helens 1980, 18.6 s, https://youtu.be/qm7NE8n_Jto, thumbnail set.
+- What changed today: a bright daytime side view, with the number in an everyday unit (Olympic pools, 11 pool icons filling with rock) instead of km or metres.
+- Live counts (publish/done/2026-11-29-stats.json): 2004 earthquake 1,323 after about 24 h; Tambora 1,192; Chelyabinsk 1,185; Carrington 48; Valdivia 7,463 (still climbing).
+- Deep read (publish/done/2026-11-29-deep.json; the totals call failed with a YouTube 500 error, so the numbers below come from traffic and retention; Tambora not in analytics yet):
+  - Chelyabinsk (ebQR1lmNdsw, 18.8 s): 664 views in analytics, stayed 48% (318 engaged), avg viewed about 81% from the feed, early relative retention 0.52-0.61, search 40 (6%).
