@@ -1,0 +1,27 @@
+{
+ "slug": "st-helens-1980",
+ "note": "Code-rendered by pipeline/anim_st_helens.py; only the voice lines are fetched.",
+ "voice": "ElevenLabs Liam (TX3LPaxmHKxFdv7VOQHJ), eleven_v4",
+ "segments": [
+  {
+   "text": "The biggest landslide ever recorded!",
+   "audio": "pipeline/free/audio/st-helens-1980/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/8lyj7bYZkxin5AUo8SBE/iF6EuEMoBkpMGk2rBs9f/content.mp3?Expires=1795971600&KeyName=assets-cdn-key-1&Signature=myr-RYL-FB_CK95p34sD9CFUpvg="
+  },
+  {
+   "text": "In nineteen eighty, Mount St. Helens blew out its side, and the whole slope slid away.",
+   "audio": "pipeline/free/audio/st-helens-1980/02.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/P6xTEjuoIfAEYqcuoPZd/jxgzhD1l6vMpChJQmVpL/content.mp3?Expires=1795971600&KeyName=assets-cdn-key-1&Signature=RxkCFwUbVHYoZgdZ-z5C_dDHzB8="
+  },
+  {
+   "text": "More than a million Olympic pools of rock!",
+   "audio": "pipeline/free/audio/st-helens-1980/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/yV9St6O2x3Hg5tZ5XzQz/7Nh0OKYvrEwsOnZnACn5/content.mp3?Expires=1795971600&KeyName=assets-cdn-key-1&Signature=QA8WOcTpTvOQtC_86hiKQGb9pyE="
+  },
+  {
+   "text": "Fifty-seven people died, and the mountain lost four hundred meters of height.",
+   "audio": "pipeline/free/audio/st-helens-1980/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/sTi82W4eXXaE9DMrfmZg/W6uOHKqababIxqgQBypP/content.mp3?Expires=1795971600&KeyName=assets-cdn-key-1&Signature=o5ptA55sMBu3ffDyhGxZ9NmL8zw="
+  }
+ ]
+}

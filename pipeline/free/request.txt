@@ -1,2 +1,2 @@
-pipeline/specs/sumatra-2004.json
-# 2026-11-28
+pipeline/specs/st-helens-1980.json
+# 2026-11-29
