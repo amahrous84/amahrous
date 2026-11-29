@@ -17,4 +17,10 @@ Tick with the date and video link when published. Reorder toward what works (see
 - [x] Mount St. Helens 1980: changed the number to the landslide, the largest in recorded history (USGS, Wikipedia): 0.67 cubic miles, about 2.8 km3, more than a million Olympic pools of 2,500 m3; summit 9,677 ft to 8,363 ft, about 400 m lost (USGS, Britannica); 57 died (USGS, Wikipedia, Britannica). Published 2026-11-29: https://youtu.be/qm7NE8n_Jto (pipeline/anim_st_helens.py)
 - [ ] Vesuvius 79 AD: Pompeii buried under metres of ash in about a day. Mechanic: ash depth rising past a doorway and a person.
 
+- [ ] Tohoku 2011: tsunami ran up about 40 m at Miyako, Japan. Mechanic: Lituya-style side view, water climbing past a building stack with a height counter. (Wave topics: Lituya and Valdivia are the two best Shorts.)
+- [ ] Vajont Dam 1963: landslide into the reservoir pushed a wave about 250 m over the dam. Mechanic: side view of the dam, wave height counter past landmarks.
+- [ ] Great Molasses Flood, Boston 1919: a wave of molasses several metres high moving at tens of km/h. Mechanic: street side view, wave height and speed counter.
+- [ ] Halifax Explosion 1917: largest human-made explosion before nuclear weapons; windows broken kilometres away. Mechanic: blast ring over a real map of Halifax.
+- [ ] Storegga Slide, about 8,000 years ago: undersea landslide off Norway, tsunami ran up many metres in Shetland. Mechanic: map, slide area counter.
+
 Already done on the channel (do not repeat): Krakatoa (The Loudest Sound in History).
