@@ -154,3 +154,12 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Live counts (publish/done/2026-11-29-stats.json): 2004 earthquake 1,323 after about 24 h; Tambora 1,192; Chelyabinsk 1,185; Carrington 48; Valdivia 7,463 (still climbing).
 - Deep read (publish/done/2026-11-29-deep.json; the totals call failed with a YouTube 500 error, so the numbers below come from traffic and retention; Tambora not in analytics yet):
   - Chelyabinsk (ebQR1lmNdsw, 18.8 s): 664 views in analytics, stayed 48% (318 engaged), avg viewed about 81% from the feed, early relative retention 0.52-0.61, search 40 (6%).
+
+## 2026-11-30
+- Published at the 5:48 pm Riyadh run: How Pompeii Was Buried in 19 Hours: Vesuvius 79 AD, 18.9 s, https://youtu.be/VqTiloPaIjc, thumbnail set.
+- What changed today: a human-scale measure. The counter is depth in metres on a street, with a dashed 1.7 m person outline and an arched doorway, a running clock (1 PM to 7:30 AM) in the corner, and a hot ash cloud sweeping across at the end.
+- Live counts (publish/done/2026-11-30-stats.json): St. Helens 1,370 after about 24 h; 2004 earthquake 1,505; Tambora 1,195; Chelyabinsk 1,185; Carrington 49; Valdivia 8,356 (still climbing).
+- Deep read (publish/done/2026-11-30-deep.json):
+  - Tambora (grHqaiDnbpE, 19.2 s, partial: only 379 views in analytics): stayed 45%, avg viewed 66%, early relative retention 0.30-0.48 (weakest early hold in a while), shares 0, comments 0, search 19 (5%).
+  - Chelyabinsk (ebQR1lmNdsw, 18.8 s): 1,117 views, stayed 48%, avg viewed 81%, early 0.52-0.61, shares 0, 2 subscribers, search 58 (5%).
+  - Valdivia (lC3Yq__iigE, 20 s): 6,296 in analytics, stayed 44%, avg viewed 98%, early 0.56-0.61, 6 subscribers, search 2,565 (41%). Search is now the main source.
