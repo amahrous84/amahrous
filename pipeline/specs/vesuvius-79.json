@@ -1,0 +1,27 @@
+{
+ "slug": "vesuvius-79",
+ "note": "Code-rendered by pipeline/anim_vesuvius.py; only the voice lines are fetched.",
+ "voice": "ElevenLabs Liam (TX3LPaxmHKxFdv7VOQHJ), eleven_v4",
+ "segments": [
+  {
+   "text": "Pompeii was buried in nineteen hours!",
+   "audio": "pipeline/free/audio/vesuvius-79/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/pvstf08uC5hcmyHNLyrF/UTe0Wyyuw3mg6dLlR4TW/content.mp3?Expires=1796058000&KeyName=assets-cdn-key-1&Signature=xbHmJH8LcgMfMqd0Yj9LwqKr_2E="
+  },
+  {
+   "text": "In 79 AD, Vesuvius rained stones on the town, fifteen centimeters every hour.",
+   "audio": "pipeline/free/audio/vesuvius-79/02.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/MGAR4han1dXu2hGSrI5g/RMSAH1ODSOt740oMJ3O9/content.mp3?Expires=1796058000&KeyName=assets-cdn-key-1&Signature=DQGxoFVZxlkBAoLWl3Cy13eOJWU="
+  },
+  {
+   "text": "By morning, it was deeper than a man is tall!",
+   "audio": "pipeline/free/audio/vesuvius-79/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/990fzPLBalwqkrALUUhr/Ag0tPfmBJzRjZLqpRESO/content.mp3?Expires=1796058000&KeyName=assets-cdn-key-1&Signature=1ebpjaFD819bjQEEY1VtZxzbf94="
+  },
+  {
+   "text": "Then a burning ash cloud swept in. More than a thousand victims have been found there.",
+   "audio": "pipeline/free/audio/vesuvius-79/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/s8Dh6Vt3vpwJfCW5H1R9/hvqDVzyP4vs4QqrRosd4/content.mp3?Expires=1796058000&KeyName=assets-cdn-key-1&Signature=GqCSNn8-9HDWQnTRm1ZS_RnkdjU="
+  }
+ ]
+}
