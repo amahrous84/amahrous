@@ -1,0 +1,27 @@
+{
+ "slug": "tohoku-2011",
+ "note": "Code-rendered by pipeline/anim_tohoku.py; only the voice lines are fetched.",
+ "voice": "ElevenLabs Liam (TX3LPaxmHKxFdv7VOQHJ), eleven_v4",
+ "segments": [
+  {
+   "text": "This tsunami climbed almost forty meters!",
+   "audio": "pipeline/free/audio/tohoku-2011/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/mfyUkWWJ7gw9OcgRBXfM/K5baF2has3XY58mXMElJ/content.mp3?Expires=1796144400&KeyName=assets-cdn-key-1&Signature=yxS_KYHw_tzabiJX0KwQjxS4yi8="
+  },
+  {
+   "text": "In 2011, a magnitude nine earthquake hit Japan, and the sea rushed up the hills.",
+   "audio": "pipeline/free/audio/tohoku-2011/02.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/RwyQATDx5xkgkOZumkCT/DKjdv9u85eGiAsaHiuwq/content.mp3?Expires=1796144400&KeyName=assets-cdn-key-1&Signature=zw4YKFfc3ubXloDm5Csy6Ztf3HA="
+  },
+  {
+   "text": "Higher than a thirteen-story building!",
+   "audio": "pipeline/free/audio/tohoku-2011/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/AB4ghbsWOhzH5NoXa5qH/cBZe7YnFrwXkyBTcelXF/content.mp3?Expires=1796144400&KeyName=assets-cdn-key-1&Signature=4vycvL33rSPOO_EWMTD2DL-SHI8="
+  },
+  {
+   "text": "More than fifteen thousand people died in the disaster.",
+   "audio": "pipeline/free/audio/tohoku-2011/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/BGcFW5iR8yeqXoUEY3vF/9QFK1tmb2Rd7FZpaiGwa/content.mp3?Expires=1796144400&KeyName=assets-cdn-key-1&Signature=WRTUX6zheYLIfVEAuBPe6eDTXrA="
+  }
+ ]
+}

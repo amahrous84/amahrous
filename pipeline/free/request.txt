@@ -1,2 +1,2 @@
-pipeline/specs/vesuvius-79.json
-# 2026-11-30
+pipeline/specs/tohoku-2011.json
+# 2026-12-01
