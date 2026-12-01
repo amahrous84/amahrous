@@ -163,3 +163,11 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
   - Tambora (grHqaiDnbpE, 19.2 s, partial: only 379 views in analytics): stayed 45%, avg viewed 66%, early relative retention 0.30-0.48 (weakest early hold in a while), shares 0, comments 0, search 19 (5%).
   - Chelyabinsk (ebQR1lmNdsw, 18.8 s): 1,117 views, stayed 48%, avg viewed 81%, early 0.52-0.61, shares 0, 2 subscribers, search 58 (5%).
   - Valdivia (lC3Yq__iigE, 20 s): 6,296 in analytics, stayed 44%, avg viewed 98%, early 0.56-0.61, 6 subscribers, search 2,565 (41%). Search is now the main source.
+
+## 2026-12-01
+- Published at the 5:48 pm Riyadh run: The 2011 Japan Tsunami Climbed Almost 40 Meters, 18.0 s, https://youtu.be/pCEunrf5ZME, thumbnail set.
+- What changed today: back to the Lituya layout (water climbing, counter in metres, no top band, bright day sky) with buildings in floors as rulers and the red 38.9 m line from frame 0.
+- Live counts (publish/done/2026-12-01-stats.json): Vesuvius only 284 after about 24 h (weak start, the feed barely tested it; second weak start after Carrington); St. Helens 1,716; 2004 earthquake 1,585; Tambora 1,205; Valdivia 8,509.
+- Deep read (publish/done/2026-12-01-deep.json; St. Helens not in analytics yet):
+  - 2004 earthquake (QCr5fCU7keQ, 19.6 s): 1,296 views, stayed 52% (best since Lituya), avg viewed 75%, early relative retention 0.35-0.53, shares 0, comments 0, search 164 (13%).
+  - Tambora (grHqaiDnbpE, 19.2 s): 1,196 views, stayed 48%, avg viewed 74%, early 0.40-0.53, shares 0, search 71 (6%).
