@@ -18,7 +18,7 @@ Tick with the date and video link when published. Reorder toward what works (see
 - [x] Vesuvius 79 AD (2026-11-30, https://youtu.be/VqTiloPaIjc): pumice fell on Pompeii at 12-15 cm an hour from about 1 pm, about 2.4-2.8 m deep by about 7:30 am, then pyroclastic surges; more than 1,000 victims found (about 1,044 casts plus bones of about 100). Sources: Behncke/Michigan Tech Vesuvio 79 page, Wikipedia, Scientific American blog 'How Pompeii Perished'.
 
 - [x] Tohoku 2011 (2026-12-01, https://youtu.be/pCEunrf5ZME): run-up 38.9 m at Aneyoshi Bay near Miyako (some reports up to 40.5 m), Mw 9.0-9.1, more than 15,000 dead. Sources: EERI Special Earthquake Report Nov 2011 (Dengler and Sugimoto), Wikipedia.
-- [ ] Vajont Dam 1963: landslide into the reservoir pushed a wave about 250 m over the dam. Mechanic: side view of the dam, wave height counter past landmarks.
+- [x] Vajont Dam 1963 (2026-12-02, https://youtu.be/FU9PA_E-5jY): about 260 million m3 of rock slid into the reservoir in under 45 s; wave more than 100 m over the 262 m dam (sources range 100 to 250 m, so the Short says 100+ m); about 2,000 dead; dam still stands. Sources: Wikipedia, Britannica, ASDSO damfailures.org.
 - [ ] Great Molasses Flood, Boston 1919: a wave of molasses several metres high moving at tens of km/h. Mechanic: street side view, wave height and speed counter.
 - [ ] Halifax Explosion 1917: largest human-made explosion before nuclear weapons; windows broken kilometres away. Mechanic: blast ring over a real map of Halifax.
 - [ ] Storegga Slide, about 8,000 years ago: undersea landslide off Norway, tsunami ran up many metres in Shetland. Mechanic: map, slide area counter.

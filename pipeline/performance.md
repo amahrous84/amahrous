@@ -171,3 +171,11 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Deep read (publish/done/2026-12-01-deep.json; St. Helens not in analytics yet):
   - 2004 earthquake (QCr5fCU7keQ, 19.6 s): 1,296 views, stayed 52% (best since Lituya), avg viewed 75%, early relative retention 0.35-0.53, shares 0, comments 0, search 164 (13%).
   - Tambora (grHqaiDnbpE, 19.2 s): 1,196 views, stayed 48%, avg viewed 74%, early 0.40-0.53, shares 0, search 71 (6%).
+
+## 2026-12-02
+- Published at the 5:48 pm Riyadh run: The Vajont Dam Disaster: A Mountain Fell Into the Lake in 45 Seconds, 19.8 s, https://youtu.be/FU9PA_E-5jY, thumbnail set.
+- What changed today: the counter is volume (million m3) with a running stopwatch to 45 s in the corner, the guess is about speed ("HOW FAST DID IT FALL?"), and the target is the red outline of the whole slide on the mountain from frame 0.
+- Live counts (publish/done/2026-12-02-stats.json): Tohoku 1,034 after about 24 h (normal test batch again after Vesuvius); Vesuvius 320 (stalled); St. Helens 1,826; 2004 earthquake 1,634; Valdivia 8,657.
+- Deep read (publish/done/2026-12-02-deep.json; Vesuvius not in analytics yet):
+  - St. Helens (qm7NE8n_Jto, 18.6 s): 1,328 views, stayed 51%, avg viewed 74%, early relative retention 0.41-0.54, shares 0, comments 0, 1 subscriber, search 29 (2%).
+  - 2004 earthquake (QCr5fCU7keQ): 1,494 views, stayed 51%, avg viewed 76%, early 0.37-0.53, 1 share, search 229 (15%, growing).
