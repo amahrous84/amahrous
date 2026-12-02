@@ -1,0 +1,27 @@
+{
+ "slug": "vajont-1963",
+ "note": "Code-rendered by pipeline/anim_vajont.py; only the voice lines are fetched.",
+ "voice": "ElevenLabs Liam (TX3LPaxmHKxFdv7VOQHJ), eleven_v4",
+ "segments": [
+  {
+   "text": "A mountain slid into this lake in forty-five seconds!",
+   "audio": "pipeline/free/audio/vajont-1963/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/TPOYBRxLH0dlcIzsJ4wJ/QqGBZViG7yA1pAnLhJMW/content.mp3?Expires=1796230800&KeyName=assets-cdn-key-1&Signature=MCeNos6U11O-o6Exz-v9Z5pL7Mc="
+  },
+  {
+   "text": "Vajont, Italy, 1963. Two hundred and sixty million cubic meters of rock!",
+   "audio": "pipeline/free/audio/vajont-1963/02.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/BTw8c3Ov7JWlLnciWS4H/Fi1RczilvKBsNRbN572Q/content.mp3?Expires=1796230800&KeyName=assets-cdn-key-1&Signature=EiyjeejcYL2xWZ47JdtqRf1_ioM="
+  },
+  {
+   "text": "The wave jumped over the dam, more than a hundred meters high!",
+   "audio": "pipeline/free/audio/vajont-1963/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/fzRBYNSBFWW9d4uAV1Hb/Qs54BM5F6JlpUjOdsxRt/content.mp3?Expires=1796230800&KeyName=assets-cdn-key-1&Signature=dJGuIYNhrIIFc_WGtFSeJA9oAqI="
+  },
+  {
+   "text": "The dam still stands, but about two thousand people died below it.",
+   "audio": "pipeline/free/audio/vajont-1963/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/8ckBjpcZujhhtrjgrTK6/n7wpacR0wu4ckGEmw2Hw/content.mp3?Expires=1796230800&KeyName=assets-cdn-key-1&Signature=nhVp7es3wY86zQNBHIZrJbDOq-M="
+  }
+ ]
+}
