@@ -1,0 +1,324 @@
+{
+  "stats": true,
+  "result": {
+    "live": [
+      {
+        "id": "pCEunrf5ZME",
+        "title": "The 2011 Japan Tsunami Climbed Almost 40 Meters",
+        "published": "2026-12-01T14:55:16Z",
+        "viewCount": "1034",
+        "likeCount": "11",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "VqTiloPaIjc",
+        "title": "How Pompeii Was Buried in 19 Hours: Vesuvius 79 AD",
+        "published": "2026-11-30T14:56:34Z",
+        "viewCount": "320",
+        "likeCount": "2",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "qm7NE8n_Jto",
+        "title": "The Biggest Landslide Ever Recorded: Mount St. Helens 1980",
+        "published": "2026-11-29T14:54:52Z",
+        "viewCount": "1826",
+        "likeCount": "12",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "QCr5fCU7keQ",
+        "title": "The 2004 Earthquake That Split the Seafloor for 1,300 km",
+        "published": "2026-11-28T14:54:48Z",
+        "viewCount": "1634",
+        "likeCount": "11",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "grHqaiDnbpE",
+        "title": "The Volcano That Blew Its Own Top Off: Tambora 1815",
+        "published": "2026-11-27T14:55:53Z",
+        "viewCount": "1214",
+        "likeCount": "10",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "ebQR1lmNdsw",
+        "title": "The Chelyabinsk Meteor: 30 Hiroshima Bombs From a 20 m Rock",
+        "published": "2026-11-26T14:56:32Z",
+        "viewCount": "1187",
+        "likeCount": "13",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "fBlEp2BYCvA",
+        "title": "The Solar Storm That Put Northern Lights Over Cuba",
+        "published": "2026-11-25T14:58:20Z",
+        "viewCount": "49",
+        "likeCount": "2",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "29xz9i0_0Tc",
+        "title": "The Crater That Killed the Dinosaurs Is 180 km Wide",
+        "published": "2026-11-24T15:00:44Z",
+        "viewCount": "1475",
+        "likeCount": "9",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "lC3Yq__iigE",
+        "title": "The Tsunami That Crossed the Whole Pacific",
+        "published": "2026-11-23T15:00:07Z",
+        "viewCount": "8657",
+        "likeCount": "45",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "TESVlkE2A0E",
+        "title": "The Volcano Boom Heard 10,000 km Away",
+        "published": "2026-11-18T14:48:07Z",
+        "viewCount": "1526",
+        "likeCount": "11",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    ],
+    "analytics": {
+      "kind": "youtubeAnalytics#resultTable",
+      "columnHeaders": [
+        {
+          "name": "video",
+          "columnType": "DIMENSION",
+          "dataType": "STRING"
+        },
+        {
+          "name": "views",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "engagedViews",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "averageViewPercentage",
+          "columnType": "METRIC",
+          "dataType": "FLOAT"
+        },
+        {
+          "name": "averageViewDuration",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "likes",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "comments",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "shares",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "subscribersGained",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        }
+      ],
+      "rows": [
+        [
+          "lC3Yq__iigE",
+          8244,
+          3487,
+          94.57,
+          18,
+          45,
+          0,
+          0,
+          8
+        ],
+        [
+          "TESVlkE2A0E",
+          1515,
+          715,
+          96.98,
+          19,
+          11,
+          0,
+          0,
+          1
+        ],
+        [
+          "QCr5fCU7keQ",
+          1494,
+          764,
+          76.18,
+          15,
+          10,
+          0,
+          1,
+          0
+        ],
+        [
+          "29xz9i0_0Tc",
+          1474,
+          644,
+          86.08,
+          17,
+          9,
+          0,
+          0,
+          0
+        ],
+        [
+          "qm7NE8n_Jto",
+          1328,
+          676,
+          73.54,
+          13,
+          11,
+          0,
+          0,
+          1
+        ],
+        [
+          "grHqaiDnbpE",
+          1196,
+          573,
+          73.74,
+          14,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          "ebQR1lmNdsw",
+          1186,
+          564,
+          81,
+          15,
+          13,
+          0,
+          0,
+          2
+        ],
+        [
+          "P4a7gDNGjsw",
+          85,
+          27,
+          119.75,
+          14,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "fBlEp2BYCvA",
+          49,
+          25,
+          76.51,
+          13,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "qBNDPrfgDAw",
+          45,
+          19,
+          80.41,
+          16,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "jMz9QCEHYhg",
+          29,
+          12,
+          97.83,
+          20,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "PVE-KfMC8_M",
+          28,
+          13,
+          102.49999999999999,
+          17,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "V_uj_8D4Hxk",
+          3,
+          2,
+          85.6,
+          21,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "Hq7kDGT0eAg",
+          2,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "jP1Is973p18",
+          2,
+          2,
+          3.56,
+          10,
+          1,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  }
+}
