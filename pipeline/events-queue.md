@@ -24,3 +24,6 @@ Tick with the date and video link when published. Reorder toward what works (see
 - [ ] Storegga Slide, about 8,000 years ago: undersea landslide off Norway, tsunami ran up many metres in Shetland. Mechanic: map, slide area counter.
 
 Already done on the channel (do not repeat): Krakatoa (The Loudest Sound in History).
+- [ ] Johnstown Flood 1889: South Fork Dam failed and a wall of water tens of feet high hit Johnstown, Pennsylvania within about an hour. Mechanic: Lituya-style side view, water height counter past buildings. (Lead, unverified.)
+- [ ] Mont Pelee 1902: a pyroclastic flow destroyed Saint-Pierre, Martinique, in minutes; only a handful of survivors. Mechanic: map/side view, cloud front with a seconds timer. (Lead, unverified.)
+- [ ] Krakatoa tsunami 1883: waves tens of metres high on the Sunda Strait coasts. Mechanic: side view, wave height counter past landmarks. (Lead, unverified.)
