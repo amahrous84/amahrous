@@ -1,2 +1,2 @@
-pipeline/specs/vajont-1963.json
-# 2026-12-02
+pipeline/specs/molasses-1919.json
+# 2026-12-03

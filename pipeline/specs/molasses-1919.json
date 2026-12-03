@@ -1,0 +1,27 @@
+{
+ "slug": "molasses-1919",
+ "note": "Code-rendered by pipeline/anim_molasses.py; only the voice lines are fetched.",
+ "voice": "ElevenLabs Liam (TX3LPaxmHKxFdv7VOQHJ), eleven_v4",
+ "segments": [
+  {
+   "text": "A wave of molasses at fifty-six kilometers per hour!",
+   "audio": "pipeline/free/audio/molasses-1919/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/A6BSz8eo1OVb7Dk93sLt/3d7ODWRtRlgIaJEjpecv/content.mp3?Expires=1796317200&KeyName=assets-cdn-key-1&Signature=yYZzYYma41oM9DLurmoetDE0SdU="
+  },
+  {
+   "text": "Boston, 1919. A giant tank burst, and almost nine million liters poured into the street.",
+   "audio": "pipeline/free/audio/molasses-1919/02.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/mQq8uRt0aVglJpXgtNtY/50AaQNhGMBqSoCpYxuf2/content.mp3?Expires=1796317200&KeyName=assets-cdn-key-1&Signature=9vzjnEmBImYvptBQSDLHfvagh-s="
+  },
+  {
+   "text": "Faster than Usain Bolt can run, and taller than a house!",
+   "audio": "pipeline/free/audio/molasses-1919/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/mQs1yibuH0QuKg3suKzq/QC7WbR5OOShahgj4NNK6/content.mp3?Expires=1796317200&KeyName=assets-cdn-key-1&Signature=PYmUh5VUXoFovhFgs4FI9uGOXQQ="
+  },
+  {
+   "text": "Twenty-one people died, and about a hundred and fifty were hurt.",
+   "audio": "pipeline/free/audio/molasses-1919/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/4Fx3WoeE7pBNz80Qeh43/j7pawxnv4r9XXsVD0mv9/content.mp3?Expires=1796317200&KeyName=assets-cdn-key-1&Signature=YCTsnm-VpryNxVuoIYeVL6lgZ18="
+  }
+ ]
+}
