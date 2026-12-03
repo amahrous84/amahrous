@@ -179,3 +179,11 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Deep read (publish/done/2026-12-02-deep.json; Vesuvius not in analytics yet):
   - St. Helens (qm7NE8n_Jto, 18.6 s): 1,328 views, stayed 51%, avg viewed 74%, early relative retention 0.41-0.54, shares 0, comments 0, 1 subscriber, search 29 (2%).
   - 2004 earthquake (QCr5fCU7keQ): 1,494 views, stayed 51%, avg viewed 76%, early 0.37-0.53, 1 share, search 229 (15%, growing).
+
+## 2026-12-03
+- Published at the 5:48 pm Riyadh run: The Great Molasses Flood: A Wave Faster Than Usain Bolt, 19.7 s, https://youtu.be/qjaEzuAj1wU, thumbnail set.
+- What changed today: the counter is speed (km/h) and the target is a famous person (Usain Bolt's 44.7 km/h) on a speed bar from frame 0, with "GUESS: CAN YOU OUTRUN IT?" as the hook; the title names the comparison.
+- Live counts (publish/done/2026-12-03-stats.json): Vajont 1,176 after about 24 h; Tohoku 1,275 (2 days); Vesuvius 326 (stalled); St. Helens 1,850; Valdivia 8,705.
+- Deep read (publish/done/2026-12-03-deep.json; Tohoku not in analytics yet):
+  - Vesuvius (VqTiloPaIjc, 18.9 s): 274 views, stayed only 22% (60 engaged), the worst of the series; avg viewed 69%, early relative retention 0.44-0.56, shares 0, search 17 (6%). The feed killed it in the first second: the opening (thin pumice layer on a quiet street, small changes) did not read as action. Keep frame 0 dramatic: the big thing already moving and large.
+  - St. Helens (qm7NE8n_Jto): 1,713 views, stayed 53% (best of the recent ones), avg viewed 77%, early 0.46-0.57, 1 subscriber, search 61 (4%).
