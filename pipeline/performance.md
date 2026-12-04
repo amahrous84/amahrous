@@ -187,3 +187,11 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Deep read (publish/done/2026-12-03-deep.json; Tohoku not in analytics yet):
   - Vesuvius (VqTiloPaIjc, 18.9 s): 274 views, stayed only 22% (60 engaged), the worst of the series; avg viewed 69%, early relative retention 0.44-0.56, shares 0, search 17 (6%). The feed killed it in the first second: the opening (thin pumice layer on a quiet street, small changes) did not read as action. Keep frame 0 dramatic: the big thing already moving and large.
   - St. Helens (qm7NE8n_Jto): 1,713 views, stayed 53% (best of the recent ones), avg viewed 77%, early 0.46-0.57, 1 subscriber, search 61 (4%).
+
+## 2026-12-04
+- Published at the 5:48 pm Riyadh run: The Halifax Explosion Made an 18 m Tsunami, 18.0 s, https://youtu.be/gRQ7okBLhhc, thumbnail set.
+- What changed today: the Tohoku layout (sea climbing past buildings to a red line) plus a blast already glowing in frame 0, so the opening has two moving things.
+- Live counts (publish/done/2026-12-04-stats.json): Vajont 1,724 after about 2 days; Tohoku 1,356; Molasses 345 after about 24 h (stalled like Vesuvius); Vesuvius 327; St. Helens 1,860.
+- Deep read (publish/done/2026-12-04-deep.json; Vajont not in analytics yet):
+  - Tohoku (pCEunrf5ZME): 986 views, stayed 49% (483), avg viewed 131% (people rewatch), early relative retention 0.76-0.77, the first Short above the 0.65 target. Shares 0, comments 0.
+  - Lesson: the climbing-sea layout with a known-height ruler holds viewers best; Molasses (speed bar) and Vesuvius (slow pumice) both stalled near 330.
