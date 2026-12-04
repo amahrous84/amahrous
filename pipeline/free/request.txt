@@ -1,2 +1,2 @@
-pipeline/specs/molasses-1919.json
-# 2026-12-03
+pipeline/specs/halifax-1917.json
+# 2026-12-04

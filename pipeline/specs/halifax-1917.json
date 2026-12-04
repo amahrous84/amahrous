@@ -1,0 +1,27 @@
+{
+ "slug": "halifax-1917",
+ "note": "Code-rendered by pipeline/anim_halifax.py; only the voice lines are fetched.",
+ "voice": "ElevenLabs Liam (TX3LPaxmHKxFdv7VOQHJ), eleven_v4",
+ "segments": [
+  {
+   "text": "This explosion made an eighteen-meter tsunami!",
+   "audio": "pipeline/free/audio/halifax-1917/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/XW0Y5VN29QJRX98vhV1C/Onm5bD6xP9IqvcNT39l5/content.mp3?Expires=1796403600&KeyName=assets-cdn-key-1&Signature=rbhyy4XqKX2iHHuGpf6TGziAuA0="
+  },
+  {
+   "text": "Halifax, 1917. A ship packed with explosives blew up in the harbor.",
+   "audio": "pipeline/free/audio/halifax-1917/02.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/MubUuUrMdKB3fhAgRlh0/Kf1oLcp340XyH5qTtSBb/content.mp3?Expires=1796403600&KeyName=assets-cdn-key-1&Signature=11NS9jRaNHFOZSKULT-TJ4tV9sE="
+  },
+  {
+   "text": "The biggest man-made blast before the atomic bomb!",
+   "audio": "pipeline/free/audio/halifax-1917/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/z14lqgFnOV38zwAT44oM/peJMKskqDSSFe2Hcb3ZO/content.mp3?Expires=1796403600&KeyName=assets-cdn-key-1&Signature=jCpqYGVfzJEaRuK-Jax8K7ABc00="
+  },
+  {
+   "text": "Nearly two thousand people died, and about nine thousand were hurt.",
+   "audio": "pipeline/free/audio/halifax-1917/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/1cxzI0AsowDpHUEgpUsu/4Qv9C673HCUsMkutvsOl/content.mp3?Expires=1796403600&KeyName=assets-cdn-key-1&Signature=TRFcUjWucvx5cmcX1B5a3oSHZNY="
+  }
+ ]
+}
