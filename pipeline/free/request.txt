@@ -1,2 +1,2 @@
-pipeline/specs/halifax-1917.json
-# 2026-12-04
+pipeline/specs/storegga-slide.json
+# 2026-12-05

@@ -1,0 +1,27 @@
+{
+ "slug": "storegga-slide",
+ "note": "Code-rendered by pipeline/anim_storegga.py; only the voice lines are fetched.",
+ "voice": "ElevenLabs Liam (TX3LPaxmHKxFdv7VOQHJ), eleven_v4",
+ "segments": [
+  {
+   "text": "An undersea landslide made a twenty-meter tsunami!",
+   "audio": "pipeline/free/audio/storegga-slide/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/wmyAajWRDxZ635gtcLWl/9WQFToVw5bgpM0VjHitm/content.mp3?Expires=1796490000&KeyName=assets-cdn-key-1&Signature=lhT1ZS4bB-B2tXCEj-HlgXlUEfA="
+  },
+  {
+   "text": "Eight thousand years ago, the seabed off Norway collapsed.",
+   "audio": "pipeline/free/audio/storegga-slide/02.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/wu0U88wKDrZWEiiZNZMT/H4OMNwOgwLB5ttnasnKa/content.mp3?Expires=1796490000&KeyName=assets-cdn-key-1&Signature=GNByzvS9CX6NBWQ4J4eU_F3MK6s="
+  },
+  {
+   "text": "About three and a half thousand cubic kilometers of mud slid away!",
+   "audio": "pipeline/free/audio/storegga-slide/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/Av3TxaUwDW9eoN8r9d9Q/sWZXg5bnRxFzHa52IyrB/content.mp3?Expires=1796490000&KeyName=assets-cdn-key-1&Signature=aTVdC1f1fLyN5QvBGzA8LzF3i0k="
+  },
+  {
+   "text": "In Shetland, the wave washed up higher than a six-story building.",
+   "audio": "pipeline/free/audio/storegga-slide/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/qjvVTiDT5tN7UJbrqUp7/3wYorN4eL3awK44C8J5N/content.mp3?Expires=1796490000&KeyName=assets-cdn-key-1&Signature=66V6kQ1coph39ulFnd6s5O8Qe0A="
+  }
+ ]
+}
