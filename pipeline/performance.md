@@ -195,3 +195,12 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Deep read (publish/done/2026-12-04-deep.json; Vajont not in analytics yet):
   - Tohoku (pCEunrf5ZME): 986 views, stayed 49% (483), avg viewed 131% (people rewatch), early relative retention 0.76-0.77, the first Short above the 0.65 target. Shares 0, comments 0.
   - Lesson: the climbing-sea layout with a known-height ruler holds viewers best; Molasses (speed bar) and Vesuvius (slow pumice) both stalled near 330.
+
+## 2026-12-05
+- Published at the 5:48 pm Riyadh run: The Storegga Slide: An Underwater Landslide That Made a 20 m Tsunami, 18.0 s, https://youtu.be/gGCumcxn6k8, thumbnail set.
+- What changed today: same climbing-sea layout as Tohoku/Halifax, with a small looping inset of the seabed sliding off Norway instead of the blast; the title leads with the searchable name.
+- Live counts (publish/done/2026-12-05-stats.json): Halifax 172 after about 24 h (stalled, third in a row after Molasses 400 and Vesuvius 329); Vajont 1,861; Tohoku 1,376; St. Helens 1,863.
+- Deep read (publish/done/2026-12-05-deep.json; Molasses not in analytics yet):
+  - Vajont (FU9PA_E-5jY): 1,112 views, stayed 51% (565), avg viewed 138%, early relative retention 0.54-0.58, shares 0, comments 0, search 10 (1%).
+  - Vesuvius (VqTiloPaIjc): 326 views, stayed 23%, early 0.43-0.57, search 31 (10%).
+  - Note: three of the last four Shorts stalled near 170-400 views; the feed test batch seems smaller lately, so compare stayed % once analytics arrive rather than views.
