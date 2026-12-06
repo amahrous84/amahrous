@@ -24,6 +24,6 @@ Tick with the date and video link when published. Reorder toward what works (see
 - [x] Storegga Slide (done 2026-12-05, https://youtu.be/gGCumcxn6k8; checked: about 3,500 km3, about 8,150 years ago, at least 20 m run-up in Shetland, 10-12 m in Norway; sources Bondevik et al. 2003 Eos, Britannica, Univ. of Dundee 2018), about 8,000 years ago: undersea landslide off Norway, tsunami ran up many metres in Shetland. Mechanic: map, slide area counter.
 
 Already done on the channel (do not repeat): Krakatoa (The Loudest Sound in History).
-- [ ] Johnstown Flood 1889: South Fork Dam failed and a wall of water tens of feet high hit Johnstown, Pennsylvania within about an hour. Mechanic: Lituya-style side view, water height counter past buildings. (Lead, unverified.)
+- [x] Johnstown Flood 1889 (done 2026-12-06, https://youtu.be/XztF9ZDv6UI; checked: wall 30-36 ft, used 35 ft; up to 40 mph; 20 million tons; 2,209 dead; sources JAHA, PHMC, Britannica, History.com): South Fork Dam failed and a wall of water tens of feet high hit Johnstown, Pennsylvania within about an hour. Mechanic: Lituya-style side view, water height counter past buildings. (Lead, unverified.)
 - [ ] Mont Pelee 1902: a pyroclastic flow destroyed Saint-Pierre, Martinique, in minutes; only a handful of survivors. Mechanic: map/side view, cloud front with a seconds timer. (Lead, unverified.)
 - [ ] Krakatoa tsunami 1883: waves tens of metres high on the Sunda Strait coasts. Mechanic: side view, wave height counter past landmarks. (Lead, unverified.)

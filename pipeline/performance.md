@@ -204,3 +204,11 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
   - Vajont (FU9PA_E-5jY): 1,112 views, stayed 51% (565), avg viewed 138%, early relative retention 0.54-0.58, shares 0, comments 0, search 10 (1%).
   - Vesuvius (VqTiloPaIjc): 326 views, stayed 23%, early 0.43-0.57, search 31 (10%).
   - Note: three of the last four Shorts stalled near 170-400 views; the feed test batch seems smaller lately, so compare stayed % once analytics arrive rather than views.
+
+## 2026-12-06
+- Published at the 5:48 pm Riyadh run: The Johnstown Flood: A 35-Foot Wall of Water, 18.0 s, https://youtu.be/XztF9ZDv6UI, thumbnail set.
+- What changed today: the counter is in feet (US event, US searchers), with a dam inset; same climbing-water layout as Storegga.
+- Live counts (publish/done/2026-12-06-stats.json): Storegga 1,303 after about 24 h (back to the normal test batch); Halifax 209 (stalled); Molasses 401; Vajont 1,870; Tohoku 1,392.
+- Deep read (publish/done/2026-12-06-deep.json; Halifax not in analytics yet):
+  - Tohoku (pCEunrf5ZME): 1,355 views, stayed 51% (686), avg viewed 117%, early relative retention 0.74-0.75 (above target), shares 0, comments 0, search 282 (21%, growing).
+  - Molasses (qjaEzuAj1wU): 326 views, stayed 35%, early 0.39-0.48, search 3 (1%). Speed-bar layout fails; the climbing-water layout works.
