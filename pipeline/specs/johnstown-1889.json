@@ -1,0 +1,27 @@
+{
+ "slug": "johnstown-1889",
+ "note": "Code-rendered by pipeline/anim_johnstown.py; only the voice lines are fetched.",
+ "voice": "ElevenLabs Liam (TX3LPaxmHKxFdv7VOQHJ), eleven_v4",
+ "segments": [
+  {
+   "text": "A dam burst above this town!",
+   "audio": "pipeline/free/audio/johnstown-1889/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/tzJ13gpVp3VkRMPmQ7DP/uGTNXelGM6ecHi3IaCPB/content.mp3?Expires=1796576400&KeyName=assets-cdn-key-1&Signature=OIYOEobY4iGZAnnF_ve27J1yUwE="
+  },
+  {
+   "text": "Pennsylvania, 1889. Twenty million tons of water rushed down the valley.",
+   "audio": "pipeline/free/audio/johnstown-1889/02.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/0Wpq8VL2JuJ7MT2mLlpd/x1JMY38nzzPmo3Y8irC7/content.mp3?Expires=1796576400&KeyName=assets-cdn-key-1&Signature=Nmavvupv9cYpzsMcz1l98T7PcJ8="
+  },
+  {
+   "text": "It hit Johnstown as a wall of water thirty-five feet high!",
+   "audio": "pipeline/free/audio/johnstown-1889/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/BlUG7zxCRM0Z3J2fo5rb/SOdG8hBzsAtMXygjUMAY/content.mp3?Expires=1796576400&KeyName=assets-cdn-key-1&Signature=mbX-VaJpKfehOapKloi8jlxvWTQ="
+  },
+  {
+   "text": "Two thousand two hundred and nine people died.",
+   "audio": "pipeline/free/audio/johnstown-1889/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/tqfNmfY0zhsRAq0DXovI/4qsUvNRPDEWo9v5Jayem/content.mp3?Expires=1796576400&KeyName=assets-cdn-key-1&Signature=uV5rQekUir_KRLbhw53Ml8Foyq4="
+  }
+ ]
+}

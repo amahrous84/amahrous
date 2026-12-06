@@ -1,2 +1,2 @@
-pipeline/specs/storegga-slide.json
-# 2026-12-05
+pipeline/specs/johnstown-1889.json
+# 2026-12-06
