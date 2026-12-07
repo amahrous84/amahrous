@@ -1,0 +1,27 @@
+{
+ "slug": "pelee-1902",
+ "note": "Code-rendered by pipeline/anim_pelee.py; only the voice lines are fetched.",
+ "voice": "ElevenLabs Liam (TX3LPaxmHKxFdv7VOQHJ), eleven_v4",
+ "segments": [
+  {
+   "text": "This city lasted under one minute!",
+   "audio": "pipeline/free/audio/pelee-1902/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/MsJwCwq5mLpW6YlQBhHL/BqWwAQn75vCZbY4EKAOn/content.mp3?Expires=1796662800&KeyName=assets-cdn-key-1&Signature=owuSDs1LYlvOwKkTAkDWvupHCUI="
+  },
+  {
+   "text": "Martinique, 1902. The volcano above it exploded.",
+   "audio": "pipeline/free/audio/pelee-1902/02.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/i3RTfhKnGEQRTS4cGi0r/qFzoCvnjGXx9hC8UA3FR/content.mp3?Expires=1796662800&KeyName=assets-cdn-key-1&Signature=OpNzbF1SU3XmnoXVYtaK8BnGuvc="
+  },
+  {
+   "text": "A burning cloud raced in at over a hundred and sixty kilometers an hour!",
+   "audio": "pipeline/free/audio/pelee-1902/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/u6rMnV83jp9iUYu8SuC4/jj3iEcblNzZAFpELUAHS/content.mp3?Expires=1796662800&KeyName=assets-cdn-key-1&Signature=kUmRguERJKppJqp9TORWqN56r7w="
+  },
+  {
+   "text": "About twenty-eight thousand people died. Only a few survived.",
+   "audio": "pipeline/free/audio/pelee-1902/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/CgdgDLz13acMPA6X9070/GcZkDrBEa7OYphJ0vQCU/content.mp3?Expires=1796662800&KeyName=assets-cdn-key-1&Signature=qFHOjh5Wh_itGwnbUqpLYXA7GBE="
+  }
+ ]
+}

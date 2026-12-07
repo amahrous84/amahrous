@@ -1,2 +1,2 @@
-pipeline/specs/johnstown-1889.json
-# 2026-12-06
+pipeline/specs/pelee-1902.json
+# 2026-12-07
