@@ -25,5 +25,5 @@ Tick with the date and video link when published. Reorder toward what works (see
 
 Already done on the channel (do not repeat): Krakatoa (The Loudest Sound in History).
 - [x] Johnstown Flood 1889 (done 2026-12-06, https://youtu.be/XztF9ZDv6UI; checked: wall 30-36 ft, used 35 ft; up to 40 mph; 20 million tons; 2,209 dead; sources JAHA, PHMC, Britannica, History.com): South Fork Dam failed and a wall of water tens of feet high hit Johnstown, Pennsylvania within about an hour. Mechanic: Lituya-style side view, water height counter past buildings. (Lead, unverified.)
-- [ ] Mont Pelee 1902: a pyroclastic flow destroyed Saint-Pierre, Martinique, in minutes; only a handful of survivors. Mechanic: map/side view, cloud front with a seconds timer. (Lead, unverified.)
+- [x] Mont Pelee 1902 (done 2026-12-07, https://youtu.be/167H6B_5mKg; checked: about 28,000 died, under a minute, 160+ km/h, a few survivors; sources Wikipedia, SDSU, Scientific American, History.com): a pyroclastic flow destroyed Saint-Pierre, Martinique, in minutes; only a handful of survivors. Mechanic: map/side view, cloud front with a seconds timer. (Lead, unverified.)
 - [ ] Krakatoa tsunami 1883: waves tens of metres high on the Sunda Strait coasts. Mechanic: side view, wave height counter past landmarks. (Lead, unverified.)

@@ -212,3 +212,10 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Deep read (publish/done/2026-12-06-deep.json; Halifax not in analytics yet):
   - Tohoku (pCEunrf5ZME): 1,355 views, stayed 51% (686), avg viewed 117%, early relative retention 0.74-0.75 (above target), shares 0, comments 0, search 282 (21%, growing).
   - Molasses (qjaEzuAj1wU): 326 views, stayed 35%, early 0.39-0.48, search 3 (1%). Speed-bar layout fails; the climbing-water layout works.
+
+## 2026-12-07
+- Published at the 5:48 pm Riyadh run: Mount Pelée 1902: The City Destroyed in Under a Minute, 18.0 s, https://youtu.be/167H6B_5mKg, thumbnail set.
+- What changed today: a time counter (seconds) instead of a height counter; a dark cloud sweeps across a town toward an END OF TOWN line, with a "how long did the city last?" guess.
+- Live counts (publish/done/2026-12-07-stats.json): Johnstown 1,358 after about 24 h; Storegga 1,308 (2 days); Halifax 210 (stalled); Molasses 401; Vajont 1,882.
+- Deep read (publish/done/2026-12-07-deep.json; Storegga not in analytics yet):
+  - Halifax (gRQ7okBLhhc): 171 views, stayed 36% (61), avg viewed 84%, early relative retention 0.51-0.58, shares 0, comments 0, search 9 (5%). The explosion cloud on the left read as a static blob in frame 0; Storegga and Johnstown with the same layout but no blast got normal batches.
