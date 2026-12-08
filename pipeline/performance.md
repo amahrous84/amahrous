@@ -219,3 +219,10 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Live counts (publish/done/2026-12-07-stats.json): Johnstown 1,358 after about 24 h; Storegga 1,308 (2 days); Halifax 210 (stalled); Molasses 401; Vajont 1,882.
 - Deep read (publish/done/2026-12-07-deep.json; Storegga not in analytics yet):
   - Halifax (gRQ7okBLhhc): 171 views, stayed 36% (61), avg viewed 84%, early relative retention 0.51-0.58, shares 0, comments 0, search 9 (5%). The explosion cloud on the left read as a static blob in frame 0; Storegga and Johnstown with the same layout but no blast got normal batches.
+
+## 2026-12-08
+- Published at the 5:48 pm Riyadh run: The Krakatoa Tsunami: A 37 m Wave From a Volcano, 18.0 s, https://youtu.be/UMce9E_oJMg, thumbnail set.
+- What changed today: back to the plain Tohoku layout (sea climbing past buildings in floors, no inset), the layout with the best early retention.
+- Live counts (publish/done/2026-12-08-stats.json): Pelee 593 after about 24 h (below the usual batch; the dark cloud covers most of frame 0); Johnstown 1,402; Storegga 1,325; Halifax 211.
+- Deep read (publish/done/2026-12-08-deep.json; Johnstown not in analytics yet):
+  - Storegga (gGCumcxn6k8): 1,300 views, stayed 56% (732), avg viewed 85%, early relative retention 0.53-0.60, shares 0, comments 0, search 21 (2%).
