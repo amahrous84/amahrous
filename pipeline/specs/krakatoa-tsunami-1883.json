@@ -1,0 +1,27 @@
+{
+ "slug": "krakatoa-tsunami-1883",
+ "note": "Code-rendered by pipeline/anim_krakatoa_tsunami.py; only the voice lines are fetched.",
+ "voice": "ElevenLabs Liam (TX3LPaxmHKxFdv7VOQHJ), eleven_v4",
+ "segments": [
+  {
+   "text": "A volcano made a thirty-seven-meter tsunami!",
+   "audio": "pipeline/free/audio/krakatoa-tsunami-1883/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/YfsbRaUUNEceHeRfxEpB/PgKOdQ4CuhUJMrtyyFid/content.mp3?Expires=1796749200&KeyName=assets-cdn-key-1&Signature=T2QjlpBB8podRxyw3k9d58zjF5w="
+  },
+  {
+   "text": "Krakatoa, 1883. The island blew itself apart.",
+   "audio": "pipeline/free/audio/krakatoa-tsunami-1883/02.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/AaoLgNEjYqB1wp7nf52X/YOxR12hvf4zx0qyl8QDI/content.mp3?Expires=1796749200&KeyName=assets-cdn-key-1&Signature=83erqy5GWRSjSgGkxSlcqG_Uvo0="
+  },
+  {
+   "text": "The wave was higher than a twelve-story building!",
+   "audio": "pipeline/free/audio/krakatoa-tsunami-1883/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/lvL2SvvvSCcVymGXjmg8/91vRBz3x6w1mRV35yLas/content.mp3?Expires=1796749200&KeyName=assets-cdn-key-1&Signature=IxD6OPSbR_r6dAZzreEVUyf2jpM="
+  },
+  {
+   "text": "About thirty-six thousand people died, most of them in the waves.",
+   "audio": "pipeline/free/audio/krakatoa-tsunami-1883/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/I3VBl1HhOUQxd0S1tCC8/U6d4IF0sbfOIb6twjr41/content.mp3?Expires=1796749200&KeyName=assets-cdn-key-1&Signature=eNvf5GaJ3VpwvrG8pwy9UleZVHY="
+  }
+ ]
+}

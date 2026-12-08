@@ -1,2 +1,2 @@
-pipeline/specs/pelee-1902.json
-# 2026-12-07
+pipeline/specs/krakatoa-tsunami-1883.json
+# 2026-12-08
