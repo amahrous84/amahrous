@@ -1,2 +1,2 @@
-pipeline/specs/krakatoa-tsunami-1883.json
-# 2026-12-08
+pipeline/specs/st-francis-dam-1928.json
+# 2026-12-09

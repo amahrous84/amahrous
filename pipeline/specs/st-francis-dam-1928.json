@@ -1,0 +1,27 @@
+{
+ "slug": "st-francis-dam-1928",
+ "note": "Code-rendered by pipeline/anim_st_francis.py; only the voice lines are fetched.",
+ "voice": "ElevenLabs Liam (TX3LPaxmHKxFdv7VOQHJ), eleven_v4",
+ "segments": [
+  {
+   "text": "A dam broke at midnight!",
+   "audio": "pipeline/free/audio/st-francis-dam-1928/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/eYaf1Fh0JfShjyyDgaKb/0j1gORO875zPO5NZBeoG/content.mp3?Expires=1796835600&KeyName=assets-cdn-key-1&Signature=5IwNpowkLtUD66DGKCmd5mVYCkw="
+  },
+  {
+   "text": "California, 1928. Twelve billion gallons of water burst out of the St. Francis Dam.",
+   "audio": "pipeline/free/audio/st-francis-dam-1928/02.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/L3khRcHXb3H37DIKdI7Q/M6H8RXzVRHggCCybXmtM/content.mp3?Expires=1796835600&KeyName=assets-cdn-key-1&Signature=qJlQ9M5hk4sAjcW7M3wG-fsCa80="
+  },
+  {
+   "text": "The first wave was a hundred and forty feet high!",
+   "audio": "pipeline/free/audio/st-francis-dam-1928/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/HFGPu1d8sDKtxXyFFzi8/80GPO9xdYTHZ0bQ6un5H/content.mp3?Expires=1796835600&KeyName=assets-cdn-key-1&Signature=FfiRJNj8PweaCQgq1b0b3OrJd8k="
+  },
+  {
+   "text": "At least four hundred and thirty-one people died.",
+   "audio": "pipeline/free/audio/st-francis-dam-1928/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/5eM8gQsiOAzZJPnMJCGg/BtVo2Tk7nG6nkeorVq1r/content.mp3?Expires=1796835600&KeyName=assets-cdn-key-1&Signature=uGHE_7RHxEjsv9IlwNitGbZ9FtA="
+  }
+ ]
+}
