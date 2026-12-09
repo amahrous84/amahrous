@@ -218,7 +218,7 @@ def main():
                 '-map', '0:v', '-map', '[aout]', '-c:a', 'aac', '-b:a', '160k', '-t', str(TOTAL)]
     cmd += ['-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '20', out]
     subprocess.run(cmd, check=True)
-    print('wrote', out, 'beats', [round(t_of(m), 2) for m in (7, 10, 15, 20, 25, 30, 35)], 'total', TOTAL)
+    print('wrote', out, 'beats', [round(t_of(m), 2) for m in (7, 15.24, 24.38, 36.58)], 'total', TOTAL)
 
 
 if __name__ == '__main__':
