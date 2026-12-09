@@ -226,3 +226,11 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Live counts (publish/done/2026-12-08-stats.json): Pelee 593 after about 24 h (below the usual batch; the dark cloud covers most of frame 0); Johnstown 1,402; Storegga 1,325; Halifax 211.
 - Deep read (publish/done/2026-12-08-deep.json; Johnstown not in analytics yet):
   - Storegga (gGCumcxn6k8): 1,300 views, stayed 56% (732), avg viewed 85%, early relative retention 0.53-0.60, shares 0, comments 0, search 21 (2%).
+
+## 2026-12-09
+- Published at the 5:48 pm Riyadh run: The St. Francis Dam Disaster: A 140-Foot Flood Wave, 18.0 s, https://youtu.be/i0XyHkQFuh0, thumbnail set.
+- What changed today: same climbing-water layout, counter in feet for a US event (like Johnstown).
+- Live counts (publish/done/2026-12-09-stats.json): Krakatoa tsunami only 33 views after about 24 h (feed barely tested it; possibly because the channel already has a Krakatoa Short, or the layout is now repeated too often); Pelee 717; Johnstown 1,419; Storegga 1,389.
+- Deep read (publish/done/2026-12-09-deep.json; Pelee not in analytics yet):
+  - Johnstown (XztF9ZDv6UI): 1,355 views, stayed 50% (683), avg viewed 82%, early relative retention 0.51-0.60, shares 0, comments 0, 1 subscriber, search 33 (2%).
+- Watch: if St. Francis also gets a tiny batch, the identical buildings layout is being treated as repetitive; vary the scene (canyon, dam, town) next time.
