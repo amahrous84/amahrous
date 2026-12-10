@@ -1,2 +1,2 @@
-pipeline/specs/st-francis-dam-1928.json
-# 2026-12-09
+pipeline/specs/malpasset-1959.json
+# 2026-12-10

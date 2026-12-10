@@ -1,0 +1,27 @@
+{
+ "slug": "malpasset-1959",
+ "note": "Code-rendered by pipeline/anim_malpasset.py; only the voice lines are fetched.",
+ "voice": "ElevenLabs Liam (TX3LPaxmHKxFdv7VOQHJ), eleven_v4",
+ "segments": [
+  {
+   "text": "This dam burst at night!",
+   "audio": "pipeline/free/audio/malpasset-1959/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/r1efTWKabo1TpuiDp8p4/GSZWNI150oLc7GEoCnv3/content.mp3?Expires=1796922000&KeyName=assets-cdn-key-1&Signature=TkSieRJSHPzGiocXjaQL7XRlZEk="
+  },
+  {
+   "text": "France, 1959. The Malpasset Dam split open above the town of Fréjus.",
+   "audio": "pipeline/free/audio/malpasset-1959/02.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/UJl79KvtQzWyFnCFJIh0/frBYZsvTBoEpb0Ttikad/content.mp3?Expires=1796922000&KeyName=assets-cdn-key-1&Signature=JzfwqDlT0MYc5dPKg8sMN4DfRRo="
+  },
+  {
+   "text": "A wall of water forty meters high raced down the valley!",
+   "audio": "pipeline/free/audio/malpasset-1959/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/YBMUokuLFZMDr5CYEpcw/2rH1ONpwgCA3ZjSLeJjn/content.mp3?Expires=1796922000&KeyName=assets-cdn-key-1&Signature=ez8QNv-h1Y4idSvEfQA8mJz0jrU="
+  },
+  {
+   "text": "More than four hundred and twenty people died.",
+   "audio": "pipeline/free/audio/malpasset-1959/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/MylzccibpBTBJmzoW0Jz/BolCljaqajH0eoKA0YTX/content.mp3?Expires=1796922000&KeyName=assets-cdn-key-1&Signature=T5gflakdsLTSXcBnOC0VFfQ72Lo="
+  }
+ ]
+}
