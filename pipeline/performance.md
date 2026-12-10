@@ -234,3 +234,10 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Deep read (publish/done/2026-12-09-deep.json; Pelee not in analytics yet):
   - Johnstown (XztF9ZDv6UI): 1,355 views, stayed 50% (683), avg viewed 82%, early relative retention 0.51-0.60, shares 0, comments 0, 1 subscriber, search 33 (2%).
 - Watch: if St. Francis also gets a tiny batch, the identical buildings layout is being treated as repetitive; vary the scene (canyon, dam, town) next time.
+
+## 2026-12-10
+- Published at the 5:48 pm Riyadh run: The Malpasset Dam Disaster: A 40 m Wall of Water, 18.0 s, https://youtu.be/CAt9NMAdDzM, thumbnail set.
+- What changed today: nothing in the layout (St. Francis got a normal batch, so the Krakatoa stall was the repeat topic, not the layout).
+- Live counts (publish/done/2026-12-10-stats.json): St. Francis 1,009 after about 24 h (normal batch); Krakatoa tsunami 49 (stalled; the channel already has a Krakatoa Short, avoid repeat topics); Pelee 750; Johnstown 1,418; Storegga 1,423.
+- Deep read (publish/done/2026-12-10-deep.json; Krakatoa tsunami not in analytics yet):
+  - Pelee (167H6B_5mKg): 566 views, stayed 50% (281), avg viewed 79%, early relative retention 0.50-0.57, shares 0, comments 0, 1 subscriber, search 3 (1%).
