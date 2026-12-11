@@ -241,3 +241,10 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Live counts (publish/done/2026-12-10-stats.json): St. Francis 1,009 after about 24 h (normal batch); Krakatoa tsunami 49 (stalled; the channel already has a Krakatoa Short, avoid repeat topics); Pelee 750; Johnstown 1,418; Storegga 1,423.
 - Deep read (publish/done/2026-12-10-deep.json; Krakatoa tsunami not in analytics yet):
   - Pelee (167H6B_5mKg): 566 views, stayed 50% (281), avg viewed 79%, early relative retention 0.50-0.57, shares 0, comments 0, 1 subscriber, search 3 (1%).
+
+## 2026-12-11
+- Published at the 5:48 pm Riyadh run: The 1700 Cascadia Earthquake: A Tsunami From America to Japan, 19.4 s, https://youtu.be/-2BXlos5CFg, thumbnail set.
+- What changed today: back to the Valdivia map layout (wave front crossing the Pacific, hours counter, JAPAN gauge line), the layout of the best search performer, after six days of the climbing-water layout.
+- Live counts (publish/done/2026-12-11-stats.json): Malpasset 874 after about 24 h (normal batch); St. Francis 1,051; Krakatoa tsunami 53; Pelee 750; Johnstown 1,421; Storegga 1,444.
+- Deep read (publish/done/2026-12-11-deep.json; St. Francis not in analytics yet):
+  - Krakatoa tsunami (UMce9E_oJMg): 33 views, stayed 45% (15), avg viewed 120%, early relative retention 0.78-0.80, shares 0, comments 0, search 26 (79%). The feed never tested it at all; the few viewers it reached held well, so the stall was distribution (repeat topic), not the video.
