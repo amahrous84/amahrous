@@ -1,2 +1,2 @@
-pipeline/specs/malpasset-1959.json
-# 2026-12-10
+pipeline/specs/cascadia-1700.json
+# 2026-12-11
