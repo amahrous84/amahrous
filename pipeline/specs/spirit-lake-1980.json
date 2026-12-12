@@ -1,0 +1,27 @@
+{
+ "slug": "spirit-lake-1980",
+ "note": "Spirit Lake wave 1980, Liam lines",
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "segments": [
+  {
+   "text": "In 1980, the side of Mount St. Helens collapsed straight into Spirit Lake.",
+   "audio": "pipeline/free/audio/spirit-lake-1980/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/rJMEVMKqrPBF9PdIzlft/gSZstw8nxuDgxRvGhK4v/content.mp3?Expires=1797094800&KeyName=assets-cdn-key-1&Signature=2IKHYvA2i9zWH4_1PfB2u5ts_Do="
+  },
+  {
+   "text": "Guess how high the lake water climbed.",
+   "audio": "pipeline/free/audio/spirit-lake-1980/02.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/UU5fi9FqFKgJvrFsXwvg/cVmMV4mygNFTtLdEV5x5/content.mp3?Expires=1797094800&KeyName=assets-cdn-key-1&Signature=GFhrC66iUq6ESTp-M5glQ0_tCfc="
+  },
+  {
+   "text": "About 260 meters, higher than the Golden Gate Bridge towers.",
+   "audio": "pipeline/free/audio/spirit-lake-1980/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/m9dlfMedGpHUQ9dB7GO3/XGHqXxLaW09J8jSC8tDv/content.mp3?Expires=1797094800&KeyName=assets-cdn-key-1&Signature=WeaAmufIUHhQnunk4-t8NOAxfXY="
+  },
+  {
+   "text": "And it ripped away every tree in its path on the way up.",
+   "audio": "pipeline/free/audio/spirit-lake-1980/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/468SIXCWtNSK76YfVlvj/NtmSgjD5PYv2PfXhHGAg/content.mp3?Expires=1797094800&KeyName=assets-cdn-key-1&Signature=FTfQ2u1H2SUE06_sxynHHAzKu3Q="
+  }
+ ]
+}

@@ -1,2 +1,2 @@
-pipeline/specs/cascadia-1700.json
-# 2026-12-11
+pipeline/specs/spirit-lake-1980.json
+# 2026-12-12
