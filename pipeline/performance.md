@@ -248,3 +248,11 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Live counts (publish/done/2026-12-11-stats.json): Malpasset 874 after about 24 h (normal batch); St. Francis 1,051; Krakatoa tsunami 53; Pelee 750; Johnstown 1,421; Storegga 1,444.
 - Deep read (publish/done/2026-12-11-deep.json; St. Francis not in analytics yet):
   - Krakatoa tsunami (UMce9E_oJMg): 33 views, stayed 45% (15), avg viewed 120%, early relative retention 0.78-0.80, shares 0, comments 0, search 26 (79%). The feed never tested it at all; the few viewers it reached held well, so the stall was distribution (repeat topic), not the video.
+
+## 2026-12-12
+- Published at the 5:48 pm Riyadh run: The Spirit Lake Wave: Water 260 m Up a Mountainside, 18.4 s, https://youtu.be/UctlyNwyUBU, thumbnail set.
+- What changed today: back to the Lituya side view (water climbing a slope past landmarks), the layout of the channel's best Short; St. Helens is not in the title to avoid a repeat-topic stall.
+- Live counts (publish/done/2026-12-12-stats.json): Cascadia 1,455 after about 24 h (strong first day for the map layout); Malpasset 964; St. Francis 1,052; Krakatoa tsunami 53.
+- Deep read (publish/done/2026-12-12-deep.json; Malpasset not in analytics yet):
+  - St. Francis (i0XyHkQFuh0): 1,010 views, stayed 43% (437), avg viewed 80%, early relative retention 0.45-0.57, shares 0, comments 0, search 11 (1%).
+- Queue topped up with five unverified wave leads (Taan Fiord, Scotch Cap 1946, Unzen 1792, Karrat Fjord, Tafjord).
