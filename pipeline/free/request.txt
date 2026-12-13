@@ -1,2 +1,2 @@
-pipeline/specs/spirit-lake-1980.json
-# 2026-12-12
+pipeline/specs/taan-fiord-2015.json
+# 2026-12-13

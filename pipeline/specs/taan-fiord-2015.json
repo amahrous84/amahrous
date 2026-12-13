@@ -1,0 +1,27 @@
+{
+ "slug": "taan-fiord-2015",
+ "note": "Taan Fiord 2015, Liam lines",
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "segments": [
+  {
+   "text": "In 2015, a mountainside in Alaska fell straight into a fjord.",
+   "audio": "pipeline/free/audio/taan-fiord-2015/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/EALKkQ4fR8l0cjcuSRu2/qm8O04kWSPkVNoHDAZTP/content.mp3?Expires=1797181200&KeyName=assets-cdn-key-1&Signature=2o8cNHND-nSonpUJOAX1ai_T1oU="
+  },
+  {
+   "text": "Guess how high the water climbed.",
+   "audio": "pipeline/free/audio/taan-fiord-2015/02.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/xntXHHqzxsyMo1I6PlGI/O3QxRzMRQVf9Nf2uBhVX/content.mp3?Expires=1797181200&KeyName=assets-cdn-key-1&Signature=CrGHooxo3mJJi0xkI_E7kXTpt5E="
+  },
+  {
+   "text": "193 meters, higher than the Washington Monument.",
+   "audio": "pipeline/free/audio/taan-fiord-2015/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/a8emjxldHgjPP7eSunzI/sMKm41PnSOuLUFSP9eBW/content.mp3?Expires=1797181200&KeyName=assets-cdn-key-1&Signature=grW6M4WYDpA2NiKJl4UdoF_wOYQ="
+  },
+  {
+   "text": "Nobody died, and scientists first picked it up on earthquake sensors.",
+   "audio": "pipeline/free/audio/taan-fiord-2015/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/MrQWVAHm8dCzPYQY4ChV/IfHpF0U3c0Wa2w1eI2Sm/content.mp3?Expires=1797181200&KeyName=assets-cdn-key-1&Signature=E7HYv4d997SpfOAfCXsRNIWuj2c="
+  }
+ ]
+}
