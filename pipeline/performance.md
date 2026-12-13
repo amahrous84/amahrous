@@ -256,3 +256,10 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Deep read (publish/done/2026-12-12-deep.json; Malpasset not in analytics yet):
   - St. Francis (i0XyHkQFuh0): 1,010 views, stayed 43% (437), avg viewed 80%, early relative retention 0.45-0.57, shares 0, comments 0, search 11 (1%).
 - Queue topped up with five unverified wave leads (Taan Fiord, Scotch Cap 1946, Unzen 1792, Karrat Fjord, Tafjord).
+
+## 2026-12-13
+- Published at the 5:48 pm Riyadh run: The Taan Fiord Tsunami: A 193 m Wave in Alaska, 18.8 s, https://youtu.be/GNURULGSy4g, thumbnail set.
+- What changed today: same Lituya side view as Spirit Lake, with the Washington Monument as the top ruler and a glacier valley behind.
+- Live counts (publish/done/2026-12-13-stats.json): Spirit Lake 1,531 after about 24 h (strong); Cascadia 1,576 (2 days); Malpasset 991; St. Francis 1,052.
+- Deep read (publish/done/2026-12-13-deep.json; Cascadia not in analytics yet):
+  - Malpasset (CAt9NMAdDzM): 841 views, stayed 44% (370), avg viewed 79%, early relative retention 0.46-0.55, shares 0, comments 0, 1 like, search 8 (1%).
