@@ -1,0 +1,22 @@
+{
+ "slug": "scotch-cap-1946",
+ "note": "Scotch Cap 1946, Liam lines (line 02 reused from taan-fiord-2015)",
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "segments": [
+  {
+   "text": "In 1946, an earthquake off Alaska sent a wave straight at a lighthouse.",
+   "audio": "pipeline/free/audio/scotch-cap-1946/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/meL0nabPhmozYzook02h/cGux0STo2WgkbSU0ruxv/content.mp3?Expires=1797267600&KeyName=assets-cdn-key-1&Signature=DfS-q_IwJTNcWb4Oecu_EpDrWoA="
+  },
+  {
+   "text": "About 35 meters, as tall as an 11-story building.",
+   "audio": "pipeline/free/audio/scotch-cap-1946/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/hgMfVwpdQOl4CS5NlmUj/inbRL2ctMBKr4iP6NJq7/content.mp3?Expires=1797267600&KeyName=assets-cdn-key-1&Signature=XZvy2FiEY6z55yzWlhHmeAANHgE="
+  },
+  {
+   "text": "The lighthouse was wiped out, and all five men inside died.",
+   "audio": "pipeline/free/audio/scotch-cap-1946/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/Qclp4d5nUkirtZ1gEZsh/DEjKUbdZwoLvWGHgF0Jq/content.mp3?Expires=1797267600&KeyName=assets-cdn-key-1&Signature=BjnZmXmdPd3yQIIiu3qChfIAJxM="
+  }
+ ]
+}

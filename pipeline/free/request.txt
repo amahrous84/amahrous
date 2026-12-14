@@ -1,2 +1,2 @@
-pipeline/specs/taan-fiord-2015.json
-# 2026-12-13
+pipeline/specs/scotch-cap-1946.json
+# 2026-12-14
