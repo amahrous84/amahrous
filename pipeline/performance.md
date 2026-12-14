@@ -263,3 +263,10 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Live counts (publish/done/2026-12-13-stats.json): Spirit Lake 1,531 after about 24 h (strong); Cascadia 1,576 (2 days); Malpasset 991; St. Francis 1,052.
 - Deep read (publish/done/2026-12-13-deep.json; Cascadia not in analytics yet):
   - Malpasset (CAt9NMAdDzM): 841 views, stayed 44% (370), avg viewed 79%, early relative retention 0.46-0.55, shares 0, comments 0, 1 like, search 8 (1%).
+
+## 2026-12-14
+- Published at the 5:48 pm Riyadh run: The 1946 Aleutian Tsunami That Destroyed Scotch Cap Lighthouse, 18.4 s, https://youtu.be/VfWs4Y0jLwk, thumbnail set.
+- What changed today: back to the climbing-water buildings layout, with a red-and-white lighthouse on a bluff as the last ruler (an "OVER THE LIGHTHOUSE" beat).
+- Live counts (publish/done/2026-12-14-stats.json): Taan Fiord 1,524 after about 24 h; Spirit Lake 1,722 (2 days); Cascadia 1,620; Malpasset 994. Three wave Shorts in a row above 1.5K.
+- Deep read (publish/done/2026-12-14-deep.json; Spirit Lake not in analytics yet):
+  - Cascadia (-2BXlos5CFg, 19.4 s map): 1,419 views, stayed 43% (606), avg viewed 197% (people rewatch the crossing), early relative retention 0.61-0.64, 8 likes, 0 shares, 0 comments, 1 subscriber, search 271 (19%). Best avg viewed and likes in weeks; the map layout plus a searchable title works.
