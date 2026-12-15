@@ -270,3 +270,10 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Live counts (publish/done/2026-12-14-stats.json): Taan Fiord 1,524 after about 24 h; Spirit Lake 1,722 (2 days); Cascadia 1,620; Malpasset 994. Three wave Shorts in a row above 1.5K.
 - Deep read (publish/done/2026-12-14-deep.json; Spirit Lake not in analytics yet):
   - Cascadia (-2BXlos5CFg, 19.4 s map): 1,419 views, stayed 43% (606), avg viewed 197% (people rewatch the crossing), early relative retention 0.61-0.64, 8 likes, 0 shares, 0 comments, 1 subscriber, search 271 (19%). Best avg viewed and likes in weeks; the map layout plus a searchable title works.
+
+## 2026-12-15
+- Published at the 5:48 pm Riyadh run: The 1792 Unzen Tsunami: A Volcano Collapse That Made a 57 m Wave, 18.0 s, https://youtu.be/tcXBzdFyS0E, thumbnail set.
+- What changed today: climbing-water buildings layout with an 18-floor tower as the top ruler; line 2 ("Guess how high the water climbed") reused from Taan Fiord.
+- Live counts (publish/done/2026-12-15-stats.json): Scotch Cap 1,321 after about 24 h; Taan Fiord 1,698; Spirit Lake 1,725; Cascadia 1,635.
+- Deep read (publish/done/2026-12-15-deep.json; Taan Fiord not in analytics yet):
+  - Spirit Lake (UctlyNwyUBU, Lituya side view): 1,524 views, stayed 55% (843), avg viewed 92%, early relative retention 0.61-0.68 (reaches the 0.65 target), 9 likes, 0 shares, 0 comments, search 23 (2%). The side view with landmark rulers holds best, as with Lituya.
