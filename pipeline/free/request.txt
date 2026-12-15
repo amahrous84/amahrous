@@ -1,2 +1,2 @@
-pipeline/specs/scotch-cap-1946.json
-# 2026-12-14
+pipeline/specs/unzen-1792.json
+# 2026-12-15

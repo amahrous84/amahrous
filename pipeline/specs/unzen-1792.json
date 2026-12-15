@@ -1,0 +1,22 @@
+{
+ "slug": "unzen-1792",
+ "note": "Unzen 1792, Liam lines (line 02 reused from taan-fiord-2015)",
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "segments": [
+  {
+   "text": "In 1792, a volcano in Japan collapsed straight into the sea.",
+   "audio": "pipeline/free/audio/unzen-1792/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/BhY4veHC2SrxpzDlh7UO/CtXcf5X0kOUoDDFB6RQC/content.mp3?Expires=1797354000&KeyName=assets-cdn-key-1&Signature=oLaETnLvdzTU5Pn8LNxFKDWd97A="
+  },
+  {
+   "text": "57 meters, taller than an 18-story building.",
+   "audio": "pipeline/free/audio/unzen-1792/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/ytUd2TjwAFNBnVqc77Zv/nT2vACKvgSlBd0XMCZd5/content.mp3?Expires=1797354000&KeyName=assets-cdn-key-1&Signature=8XDN1NfPl96E3_05c0zj-GyKtIY="
+  },
+  {
+   "text": "About fifteen thousand people died.",
+   "audio": "pipeline/free/audio/unzen-1792/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/bzDaUccWS7uvRkyTkRhc/NSeGPMZA6I85lrRt3b5X/content.mp3?Expires=1797354000&KeyName=assets-cdn-key-1&Signature=WH7v1FBBaeOcfGXUSH7DzKDiibs="
+  }
+ ]
+}
