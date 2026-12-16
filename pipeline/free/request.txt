@@ -1,2 +1,2 @@
-pipeline/specs/unzen-1792.json
-# 2026-12-15
+pipeline/specs/karrat-2017.json
+# 2026-12-16

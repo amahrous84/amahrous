@@ -1,0 +1,22 @@
+{
+ "slug": "karrat-2017",
+ "note": "Karrat Fjord 2017, Liam lines (line 02 reused from taan-fiord-2015)",
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "segments": [
+  {
+   "text": "In 2017, a mountainside in Greenland crashed into a fjord.",
+   "audio": "pipeline/free/audio/karrat-2017/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/5CQyapqAjQXawxsvhBqH/ji16w2SEX3JhzvGes1R8/content.mp3?Expires=1797440400&KeyName=assets-cdn-key-1&Signature=-wSLCmqQcNnfU0Ccwm7Jyk5ZOC4="
+  },
+  {
+   "text": "Over 90 meters, almost as tall as the Statue of Liberty.",
+   "audio": "pipeline/free/audio/karrat-2017/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/l0ndJovRULd4mbGoRgtb/NQxRfonAnMTgwrxSRS4d/content.mp3?Expires=1797440400&KeyName=assets-cdn-key-1&Signature=zqvZ75NVgO4ecdO0qxquvlmKD0M="
+  },
+  {
+   "text": "The wave raced down the fjord to a village, and four people died.",
+   "audio": "pipeline/free/audio/karrat-2017/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/afgnTjDc4PCTF8e8QRdT/ZBZqF6N5LU4cyj4LU6t6/content.mp3?Expires=1797440400&KeyName=assets-cdn-key-1&Signature=HkmUq3Ino1CdfHiaZmriOvyws1k="
+  }
+ ]
+}
