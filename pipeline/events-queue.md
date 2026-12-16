@@ -35,5 +35,9 @@ Already done on the channel (do not repeat): Krakatoa (The Loudest Sound in Hist
 - [x] 2026-12-13 https://youtu.be/GNURULGSy4g 2015 Taan Fiord landslide tsunami, Alaska: 17 Oct 2015, about 76 million m3 (180 million tons) of rock; run-up 193 m (Higman et al. 2018, USGS, NPS "over 600 ft"); no fatalities.
 - [x] 2026-12-14 https://youtu.be/VfWs4Y0jLwk 1946 Aleutian tsunami, Scotch Cap lighthouse: run-up 35.0 m (UW; UAF says a 130-ft wave), hit at 2:18 am, lighthouse destroyed, all 5 crew killed (Wikipedia, USCG).
 - [x] 2026-12-15 https://youtu.be/tcXBzdFyS0E 1792 Unzen (Mayuyama collapse), Japan: 21 May 1792; waves locally 57 m (Wikipedia, EBSCO; Wikipedia also cites an initial 100 m); about 15,000 deaths (Wikipedia, EBSCO, Smithsonian).
-- [ ] 2017 Karrat Fjord landslide, Greenland: wave ran up about 90 m and hit the village of Nuugaatsiaq. Mechanic: climbing water. (Lead, unverified.)
+- [x] 2026-12-16 https://youtu.be/r-_oe6WSQF8 2017 Karrat Fjord landslide, Greenland: 17 Jun 2017, 35-58 million m3; run-up over 90 m near the slide (NHESS 2020, Nature News); 4 died at Nuugaatsiaq (NHESS, Nature, Wikipedia).
 - [ ] 1934 Tafjord rockslide, Norway: a rockslide into the fjord made waves up to about 60 m that killed 40 people. Mechanic: climbing water. (Lead, unverified.)
+- [ ] 1929 Grand Banks tsunami, Newfoundland: an undersea landslide snapped transatlantic telegraph cables one after another; the break times showed how fast it moved. Mechanic: map with cable-break counter. (Lead, unverified.)
+- [ ] 1771 Great Yaeyama (Meiwa) tsunami, Ishigaki, Japan: run-up reported around 30 m or more. Mechanic: climbing water. (Lead, unverified.)
+- [ ] 1755 Lisbon earthquake: a tsunami followed the quake and fires and struck the city. Mechanic: climbing water past buildings. (Lead, unverified.)
+- [ ] 1964 Good Friday earthquake, Alaska: shaking lasted about 4.5 minutes. Mechanic: seconds counter of shaking. (Lead, unverified.)

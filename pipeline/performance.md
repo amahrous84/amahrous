@@ -277,3 +277,11 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Live counts (publish/done/2026-12-15-stats.json): Scotch Cap 1,321 after about 24 h; Taan Fiord 1,698; Spirit Lake 1,725; Cascadia 1,635.
 - Deep read (publish/done/2026-12-15-deep.json; Taan Fiord not in analytics yet):
   - Spirit Lake (UctlyNwyUBU, Lituya side view): 1,524 views, stayed 55% (843), avg viewed 92%, early relative retention 0.61-0.68 (reaches the 0.65 target), 9 likes, 0 shares, 0 comments, search 23 (2%). The side view with landmark rulers holds best, as with Lituya.
+
+## 2026-12-16
+- Published at the 5:48 pm Riyadh run: The 2017 Greenland Tsunami: A Landslide Wave Over 90 m High, 18.2 s, https://youtu.be/r-_oe6WSQF8, thumbnail set.
+- What changed today: Lituya side view again (best hold), with a properly drawn Statue of Liberty the water almost reaches, the Leaning Tower of Pisa and a 10-floor building as rulers.
+- Live counts (publish/done/2026-12-16-stats.json): Unzen only 32 after about 24 h (stalled, like Krakatoa; both used the buildings layout with the "M" counter and a death toll caption, but St. Francis, Malpasset and Scotch Cap used it fine); Scotch Cap 1,380; Taan Fiord 1,793; Spirit Lake 1,729; Cascadia 1,649.
+- Deep read (publish/done/2026-12-16-deep.json; Scotch Cap not in analytics yet):
+  - Taan Fiord (GNURULGSy4g, side view): 1,523 views, stayed 56% (857), avg viewed 71%, early relative retention 0.37-0.51, 11 likes, 0 shares, 0 comments, search 59 (4%).
+- Queue topped up with four leads (Grand Banks 1929, Meiwa 1771, Lisbon 1755, Alaska 1964).
