@@ -1,0 +1,324 @@
+{
+  "stats": true,
+  "result": {
+    "live": [
+      {
+        "id": "r-_oe6WSQF8",
+        "title": "The 2017 Greenland Tsunami: A Landslide Wave Over 90 m High",
+        "published": "2026-12-16T14:53:04Z",
+        "viewCount": "1131",
+        "likeCount": "3",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "tcXBzdFyS0E",
+        "title": "The 1792 Unzen Tsunami: A Volcano Collapse That Made a 57 m Wave",
+        "published": "2026-12-15T14:52:33Z",
+        "viewCount": "47",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "VfWs4Y0jLwk",
+        "title": "The 1946 Aleutian Tsunami That Destroyed Scotch Cap Lighthouse",
+        "published": "2026-12-14T14:53:32Z",
+        "viewCount": "1426",
+        "likeCount": "5",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "GNURULGSy4g",
+        "title": "The Taan Fiord Tsunami: A 193 m Wave in Alaska",
+        "published": "2026-12-13T14:52:40Z",
+        "viewCount": "1839",
+        "likeCount": "11",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "UctlyNwyUBU",
+        "title": "The Spirit Lake Wave: Water 260 m Up a Mountainside",
+        "published": "2026-12-12T14:53:30Z",
+        "viewCount": "1730",
+        "likeCount": "10",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "-2BXlos5CFg",
+        "title": "The 1700 Cascadia Earthquake: A Tsunami From America to Japan",
+        "published": "2026-12-11T14:55:47Z",
+        "viewCount": "1654",
+        "likeCount": "8",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "CAt9NMAdDzM",
+        "title": "The Malpasset Dam Disaster: A 40 m Wall of Water",
+        "published": "2026-12-10T14:53:18Z",
+        "viewCount": "1006",
+        "likeCount": "2",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "i0XyHkQFuh0",
+        "title": "The St. Francis Dam Disaster: A 140-Foot Flood Wave",
+        "published": "2026-12-09T14:53:10Z",
+        "viewCount": "1062",
+        "likeCount": "4",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "UMce9E_oJMg",
+        "title": "The Krakatoa Tsunami: A 37 m Wave From a Volcano",
+        "published": "2026-12-08T14:53:00Z",
+        "viewCount": "58",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "167H6B_5mKg",
+        "title": "Mount Pel\u00e9e 1902: The City Destroyed in Under a Minute",
+        "published": "2026-12-07T14:54:35Z",
+        "viewCount": "755",
+        "likeCount": "6",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    ],
+    "analytics": {
+      "kind": "youtubeAnalytics#resultTable",
+      "columnHeaders": [
+        {
+          "name": "video",
+          "columnType": "DIMENSION",
+          "dataType": "STRING"
+        },
+        {
+          "name": "views",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "engagedViews",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "averageViewPercentage",
+          "columnType": "METRIC",
+          "dataType": "FLOAT"
+        },
+        {
+          "name": "averageViewDuration",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "likes",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "comments",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "shares",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "subscribersGained",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        }
+      ],
+      "rows": [
+        [
+          "UctlyNwyUBU",
+          1726,
+          960,
+          90.59,
+          17,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          "GNURULGSy4g",
+          1697,
+          970,
+          70.79,
+          13,
+          11,
+          0,
+          0,
+          0
+        ],
+        [
+          "-2BXlos5CFg",
+          1634,
+          712,
+          180.13,
+          36,
+          8,
+          0,
+          0,
+          2
+        ],
+        [
+          "gGCumcxn6k8",
+          1473,
+          801,
+          83.9,
+          15,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "XztF9ZDv6UI",
+          1449,
+          719,
+          85.69,
+          15,
+          6,
+          0,
+          0,
+          1
+        ],
+        [
+          "VfWs4Y0jLwk",
+          1314,
+          633,
+          83.71,
+          15,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          "i0XyHkQFuh0",
+          1058,
+          455,
+          80.05,
+          14,
+          4,
+          0,
+          0,
+          0
+        ],
+        [
+          "CAt9NMAdDzM",
+          1001,
+          449,
+          77.62,
+          13,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "FU9PA_E-5jY",
+          799,
+          482,
+          66.73,
+          13,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "167H6B_5mKg",
+          754,
+          369,
+          73.65,
+          13,
+          6,
+          0,
+          0,
+          1
+        ],
+        [
+          "pCEunrf5ZME",
+          461,
+          235,
+          91.6,
+          16,
+          4,
+          0,
+          1,
+          0
+        ],
+        [
+          "qjaEzuAj1wU",
+          402,
+          132,
+          67.93,
+          13,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "gRQ7okBLhhc",
+          223,
+          81,
+          84.27,
+          15,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "QCr5fCU7keQ",
+          107,
+          47,
+          101.10999999999999,
+          20,
+          0,
+          0,
+          2,
+          0
+        ],
+        [
+          "UMce9E_oJMg",
+          55,
+          22,
+          105.52,
+          18,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  }
+}
