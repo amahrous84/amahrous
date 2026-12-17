@@ -285,3 +285,10 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Deep read (publish/done/2026-12-16-deep.json; Scotch Cap not in analytics yet):
   - Taan Fiord (GNURULGSy4g, side view): 1,523 views, stayed 56% (857), avg viewed 71%, early relative retention 0.37-0.51, 11 likes, 0 shares, 0 comments, search 59 (4%).
 - Queue topped up with four leads (Grand Banks 1929, Meiwa 1771, Lisbon 1755, Alaska 1964).
+
+## 2026-12-17 (read before the Tafjord 1934 Short)
+- Scotch Cap 1946 (VfWs4Y0jLwk, deep): 1,314 views, stayed 48%, avg viewed 84%, early relative retention 0.57-0.66, 5 likes, 0 shares, 0 comments, search 3%.
+- Unzen 1792 (tcXBzdFyS0E): 47 live views, still not in analytics; stalled.
+- Karrat 2017 (r-_oe6WSQF8): 1,131 live views on day one.
+- Live: Taan Fiord 1,839, Spirit Lake 1,730, Scotch Cap 1,426.
+- Changed today: Tafjord 1934 uses the side view again (best holder) with a house, a 10-floor building and Pisa as rulers on a green fjord wall.

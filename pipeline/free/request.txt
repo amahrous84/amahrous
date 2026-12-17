@@ -1,2 +1,2 @@
-pipeline/specs/karrat-2017.json
-# 2026-12-16
+pipeline/specs/tafjord-1934.json
+# 2026-12-17
