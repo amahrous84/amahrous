@@ -1,0 +1,27 @@
+{
+ "slug": "grand-banks-1929",
+ "note": "1929 Grand Banks: 12 cables cut over 13 h; 28 tsunami deaths",
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "segments": [
+  {
+   "text": "In 1929, an earthquake shook the seafloor off Newfoundland.",
+   "audio": "pipeline/free/audio/grand-banks-1929/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/KBRKySsVUIQY4wzPec8b/BtZrUPUriCfpVYzxfs7q/content.mp3?Expires=1797778800&KeyName=assets-cdn-key-1&Signature=B3dP3TutN2p7JHDKwiW7htyyBnk="
+  },
+  {
+   "text": "Guess how many undersea cables it cut.",
+   "audio": "pipeline/free/audio/grand-banks-1929/02.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/LHoit7lRGshpVzcxDQMk/CXN8j56SApxaAHTJb0Oh/content.mp3?Expires=1797778800&KeyName=assets-cdn-key-1&Signature=zEoaPihL8en16cDdELebmCwmcgA="
+  },
+  {
+   "text": "Twelve. A mud avalanche raced downhill and snapped them, one after another, for thirteen hours.",
+   "audio": "pipeline/free/audio/grand-banks-1929/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/qzWO1FCXmBiQigRMkWJv/lz2fzAW8cmbGfRK1lKp8/content.mp3?Expires=1797778800&KeyName=assets-cdn-key-1&Signature=pCZg8tuWEJZlnGdNWED623wuky4="
+  },
+  {
+   "text": "Then its tsunami hit Newfoundland, and twenty-eight people died.",
+   "audio": "pipeline/free/audio/grand-banks-1929/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/L32LQWdQQmC8iwWpQHeI/1eUYxIJZySd3xF031BVV/content.mp3?Expires=1797778800&KeyName=assets-cdn-key-1&Signature=ID0MYpfiqmuzVtpG7f6f3l3CFS0="
+  }
+ ]
+}

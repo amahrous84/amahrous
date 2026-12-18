@@ -1,2 +1,2 @@
-pipeline/specs/tafjord-1934.json
-# 2026-12-17
+pipeline/specs/grand-banks-1929.json
+# 2026-12-18
