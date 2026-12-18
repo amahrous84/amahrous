@@ -292,3 +292,8 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Karrat 2017 (r-_oe6WSQF8): 1,131 live views on day one.
 - Live: Taan Fiord 1,839, Spirit Lake 1,730, Scotch Cap 1,426.
 - Changed today: Tafjord 1934 uses the side view again (best holder) with a house, a 10-floor building and Pisa as rulers on a green fjord wall.
+
+## 2026-12-18 (read before the Grand Banks 1929 Short)
+- Unzen 1792 (tcXBzdFyS0E, deep): 26 views in analytics (53 live), stayed 38%, avg viewed 85%, early 0.56-0.71, 0 likes/shares/comments, search 69%. Like Krakatoa: the feed never tested it; almost all views came from search.
+- Karrat 2017: 1,407 live, not in analytics yet. Tafjord 1934: 1,238 on day one.
+- Changed today: new layout, a top-down seafloor map with 12 cables and a cut counter plus an hours clock (first non-height counter since Pelee).

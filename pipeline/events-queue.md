@@ -37,7 +37,7 @@ Already done on the channel (do not repeat): Krakatoa (The Loudest Sound in Hist
 - [x] 2026-12-15 https://youtu.be/tcXBzdFyS0E 1792 Unzen (Mayuyama collapse), Japan: 21 May 1792; waves locally 57 m (Wikipedia, EBSCO; Wikipedia also cites an initial 100 m); about 15,000 deaths (Wikipedia, EBSCO, Smithsonian).
 - [x] 2026-12-16 https://youtu.be/r-_oe6WSQF8 2017 Karrat Fjord landslide, Greenland: 17 Jun 2017, 35-58 million m3; run-up over 90 m near the slide (NHESS 2020, Nature News); 4 died at Nuugaatsiaq (NHESS, Nature, Wikipedia).
 - [x] 1934 Tafjord rockslide, Norway: waves ran up about 62 m near the slide (Wikipedia; NGI "above 60 m"), 40 died (NGI: 41). Done 2026-12-17: https://youtu.be/CLQKJA6W2fI
-- [ ] 1929 Grand Banks tsunami, Newfoundland: an undersea landslide snapped transatlantic telegraph cables one after another; the break times showed how fast it moved. Mechanic: map with cable-break counter. (Lead, unverified.)
+- [x] 1929 Grand Banks, Newfoundland: M7.2; a turbidity current cut 12 transatlantic cables (six at once, six more over 13 h 17 min, about 60-100 km/h); tsunami up to 13 m, 28 died. Done 2026-12-18: https://youtu.be/3ixr7Yk7Zuc
 - [ ] 1771 Great Yaeyama (Meiwa) tsunami, Ishigaki, Japan: run-up reported around 30 m or more. Mechanic: climbing water. (Lead, unverified.)
 - [ ] 1755 Lisbon earthquake: a tsunami followed the quake and fires and struck the city. Mechanic: climbing water past buildings. (Lead, unverified.)
 - [ ] 1964 Good Friday earthquake, Alaska: shaking lasted about 4.5 minutes. Mechanic: seconds counter of shaking. (Lead, unverified.)
