@@ -1,2 +1,2 @@
-pipeline/specs/grand-banks-1929.json
-# 2026-12-18
+pipeline/specs/meiwa-1771.json
+# 2026-12-19

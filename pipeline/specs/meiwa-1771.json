@@ -1,0 +1,22 @@
+{
+ "slug": "meiwa-1771",
+ "note": "1771 Meiwa tsunami, Ishigaki run-up ~30 m, ~12,000 deaths",
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "segments": [
+  {
+   "text": "In 1771, a tsunami hit Ishigaki Island in Japan.",
+   "audio": "pipeline/free/audio/meiwa-1771/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/3vI3v717BFx4tBUfHMNy/9AbGmxP0tzrA5FpImiqz/content.mp3?Expires=1797865200&KeyName=assets-cdn-key-1&Signature=jIh-LlyqD_zuEER8Aaqv_0byoks="
+  },
+  {
+   "text": "About thirty metres. As high as a ten-floor building.",
+   "audio": "pipeline/free/audio/meiwa-1771/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/qMntnf9UqMun9C2cqfax/t6976r3l4D2V1Cccy740/content.mp3?Expires=1797865200&KeyName=assets-cdn-key-1&Signature=6qvQ0AKjRm2BE4dZ0G7fwuoV-dA="
+  },
+  {
+   "text": "About twelve thousand people died across the islands.",
+   "audio": "pipeline/free/audio/meiwa-1771/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/XKcxaMzkgKvGRT4ICASy/gs5v7WgBCRwx1U3cKDAm/content.mp3?Expires=1797865200&KeyName=assets-cdn-key-1&Signature=OKbwP9_4HWoZoClIo52dBQyje7w="
+  }
+ ]
+}
