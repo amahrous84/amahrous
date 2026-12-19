@@ -297,3 +297,9 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Unzen 1792 (tcXBzdFyS0E, deep): 26 views in analytics (53 live), stayed 38%, avg viewed 85%, early 0.56-0.71, 0 likes/shares/comments, search 69%. Like Krakatoa: the feed never tested it; almost all views came from search.
 - Karrat 2017: 1,407 live, not in analytics yet. Tafjord 1934: 1,238 on day one.
 - Changed today: new layout, a top-down seafloor map with 12 cables and a cut counter plus an hours clock (first non-height counter since Pelee).
+
+## 2026-12-19 (read before the Meiwa 1771 Short)
+- Karrat 2017 (r-_oe6WSQF8, deep): 1,049 views, stayed 56%, avg viewed 71%, early relative retention 0.39-0.50 (weak), 3 likes, 0 shares, 0 comments, 1 sub, search 4%.
+- Grand Banks 1929 (3ixr7Yk7Zuc): 491 live views on day one, well below the ~1.2-1.5K norm. The new seafloor-map cable counter did worse than climbing water.
+- Live: Tafjord 1,442, Karrat 1,431, Unzen 54.
+- Changed today: back to the climbing-water side view on a bright tropical coast, with 5-floor and 10-floor buildings as rulers.
