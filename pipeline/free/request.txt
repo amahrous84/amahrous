@@ -1,2 +1,2 @@
-pipeline/specs/meiwa-1771.json
-# 2026-12-19
+pipeline/specs/lisbon-1755.json
+# 2026-12-20

@@ -1,0 +1,22 @@
+{
+ "slug": "lisbon-1755",
+ "note": "1755 Lisbon tsunami, up to about 6 m on the riverfront; tens of thousands died",
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "segments": [
+  {
+   "text": "In 1755, an earthquake wrecked Lisbon, and survivors ran to the open docks.",
+   "audio": "pipeline/free/audio/lisbon-1755/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/vd9TYv9lJv6dJNhsBzgJ/NFAa5dIs5pnumFRZ2rVa/content.mp3?Expires=1797951600&KeyName=assets-cdn-key-1&Signature=eR4116EwCDFv7QptnRloCPbCdzo="
+  },
+  {
+   "text": "About six metres. As high as a two-floor house.",
+   "audio": "pipeline/free/audio/lisbon-1755/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/KkiTyATkc7Z317w2RlkR/IVczB4yx6QoS8xEwRIUy/content.mp3?Expires=1797951600&KeyName=assets-cdn-key-1&Signature=iICM30ADv4Eyn5OhDCnumqWf04g="
+  },
+  {
+   "text": "The quake, the waves and the fires killed tens of thousands of people.",
+   "audio": "pipeline/free/audio/lisbon-1755/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/FFcldqGlALE1LnAgP8a4/tzgpvr1UuFkHH8EtBMji/content.mp3?Expires=1797951600&KeyName=assets-cdn-key-1&Signature=0BRYk87pir1JSNIi-HQZZurwLhY="
+  }
+ ]
+}
