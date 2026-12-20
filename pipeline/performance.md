@@ -303,3 +303,10 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Grand Banks 1929 (3ixr7Yk7Zuc): 491 live views on day one, well below the ~1.2-1.5K norm. The new seafloor-map cable counter did worse than climbing water.
 - Live: Tafjord 1,442, Karrat 1,431, Unzen 54.
 - Changed today: back to the climbing-water side view on a bright tropical coast, with 5-floor and 10-floor buildings as rulers.
+
+## 2026-12-20 (read before the Lisbon 1755 Short)
+- Tafjord 1934 (CLQKJA6W2fI, deep): 1,216 views, stayed 54%, avg viewed 66%, early relative retention 0.28-0.45 (weak), 2 likes, 0 shares, 0 comments, search 5%.
+- Meiwa 1771 (lhzTcQS5WuQ): only 258 live views on day one. Grand Banks: 557 after two days.
+- Live: Tafjord 1,478, Karrat 1,449.
+- Two weak starts in a row (Grand Banks, Meiwa). Early retention on the recent side-view Shorts is falling (0.28-0.50), so the copied layout may be wearing out.
+- Changed today: Lisbon 1755 on the same side view, at a small scale (6 m with a person and houses) and a story opening ("survivors ran to the docks").
