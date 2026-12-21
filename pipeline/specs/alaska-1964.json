@@ -1,0 +1,27 @@
+{
+ "slug": "alaska-1964",
+ "note": "1964 Alaska M9.2, about 4.5 minutes of shaking, 139 deaths (124 tsunami)",
+ "voice": "TX3LPaxmHKxFdv7VOQHJ",
+ "segments": [
+  {
+   "text": "In 1964, the most powerful earthquake in US history hit Alaska.",
+   "audio": "pipeline/free/audio/alaska-1964/01.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/yK7BbOgNkd9qffQOzVNe/IQ87AkqrWwrsNZ0RHqKf/content.mp3?Expires=1798038000&KeyName=assets-cdn-key-1&Signature=MM31zAv3vFxSfLkuF7Rr9y27z-g="
+  },
+  {
+   "text": "Guess how long the ground kept shaking.",
+   "audio": "pipeline/free/audio/alaska-1964/02.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/IBoMAwZMxsLleGAW6IAJ/2k4U88CSEc7IgMVJTUit/content.mp3?Expires=1798038000&KeyName=assets-cdn-key-1&Signature=Ws2ZE_DiQ4iHbX3qeOrwzhhhj80="
+  },
+  {
+   "text": "About four and a half minutes, nonstop.",
+   "audio": "pipeline/free/audio/alaska-1964/03.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/W89dukwG5Qt9O25TQUcO/Psuf5BKlzx4fVsr4r49D/content.mp3?Expires=1798038000&KeyName=assets-cdn-key-1&Signature=BGyjLfW9ZlWqf934PMuYjfN6qWg="
+  },
+  {
+   "text": "Then came the tsunamis. Of the 139 people who died, most were killed by the waves.",
+   "audio": "pipeline/free/audio/alaska-1964/04.mp3",
+   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/IKcYEYJwJSef3sQWkRYD/o9vCoO7xbvuJBBV80lW4/content.mp3?Expires=1798038000&KeyName=assets-cdn-key-1&Signature=0uHyjDaS3zavXJWA7mdaTEX7-dw="
+  }
+ ]
+}

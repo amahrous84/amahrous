@@ -1,2 +1,2 @@
-pipeline/specs/lisbon-1755.json
-# 2026-12-20
+pipeline/specs/alaska-1964.json
+# 2026-12-21
