@@ -310,3 +310,10 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Live: Tafjord 1,478, Karrat 1,449.
 - Two weak starts in a row (Grand Banks, Meiwa). Early retention on the recent side-view Shorts is falling (0.28-0.50), so the copied layout may be wearing out.
 - Changed today: Lisbon 1755 on the same side view, at a small scale (6 m with a person and houses) and a story opening ("survivors ran to the docks").
+
+## 2026-12-21 (read before the Alaska 1964 Short)
+- Grand Banks 1929 (3ixr7Yk7Zuc, deep): 457 views, stayed 37%, avg viewed 55%, early relative retention 0.15-0.37 (worst yet), 0 likes, search 1%. The cable-map layout failed.
+- Lisbon 1755 (DOF5-sywAVk): stalled at 30 views in 24 h, like Krakatoa and Unzen.
+- Meiwa 1771: 403 after two days. Tafjord 1,488.
+- Three weak Shorts in a row (Grand Banks, Meiwa, Lisbon). Possible causes: lower-stakes numbers (6 m, 30 m) and the over-used side-view layout.
+- Changed today: a new look (a shaking street and a seismograph with a clock counting to 4:30) for Alaska 1964.
