@@ -317,3 +317,10 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Meiwa 1771: 403 after two days. Tafjord 1,488.
 - Three weak Shorts in a row (Grand Banks, Meiwa, Lisbon). Possible causes: lower-stakes numbers (6 m, 30 m) and the over-used side-view layout.
 - Changed today: a new look (a shaking street and a seismograph with a clock counting to 4:30) for Alaska 1964.
+
+## 2026-12-22 (Okushiri 1993, https://youtu.be/D58Kwkr58gI)
+- Alaska 1964 (lz9b437nbcE): only 17 views after one day. The new street + seismograph look stalled too.
+- Lisbon 1755 (DOF5-sywAVk): 51 views after two days; deep analytics still empty.
+- Meiwa 1771 (lhzTcQS5WuQ, deep to Dec 19): 241 views, stayed 50%, avg viewed 72.5%, early relative retention 0.34-0.47, 1 like, 0 shares, 0 comments, search 85% (206 of 241). The feed barely tested it.
+- Four Shorts in a row (Grand Banks, Meiwa, Lisbon, Alaska) got little or no feed test, whatever the layout, so it may be a channel-level slowdown rather than the scene.
+- Changed today: a new front-on town view (the sea rising over a row of buildings with debris on top), a deadly 31 m number, and a title with both numbers ("31 Metres in 5 Minutes").

@@ -41,7 +41,7 @@ Already done on the channel (do not repeat): Krakatoa (The Loudest Sound in Hist
 - [x] 1771 Great Yaeyama (Meiwa) tsunami, Ishigaki, Japan: run-up about 30 m (modern estimate; old 40-80 m figures dropped), about 12,000 died. Done 2026-12-19: https://youtu.be/lhzTcQS5WuQ
 - [x] 1755 Lisbon: tsunami about 40-60 min after the quake, up to about 5-7 m on the downtown riverfront (studies; NOAA says 12 m run-up), about 1,000 tsunami deaths in Lisbon, tens of thousands in total. Done 2026-12-20: https://youtu.be/DOF5-sywAVk
 - [x] 1964 Good Friday earthquake, Alaska: M9.2, shaking about 4.5 minutes (USGS; Wikipedia 4 min 38 s), 139 died, 124 in tsunamis. Done 2026-12-21: https://youtu.be/lz9b437nbcE
-- [ ] 1993 Okushiri tsunami, Japan: run-up reported around 30 m within minutes of the quake. Mechanic: climbing water (vary the scene). (Lead, unverified.)
+- [x] 1993 Okushiri tsunami, Japan: run-up 31 m north of Monai (NOAA PMEL; ~30 m J-SHIS, 32 m Wikipedia), waves within about 2-5 minutes, 230 dead or missing. Front-on town view. Published 2026-12-22 https://youtu.be/D58Kwkr58gI
 - [ ] 1986 Lake Nyos, Cameroon: a lake released a cloud of CO2 that flowed downhill and killed about 1,700 people in one night. Mechanic: cloud spreading, distance counter. (Lead, unverified.)
 - [ ] 1815 Tambora eruption: explosions heard roughly 2,000 km away; the next year was the "year without a summer". Mechanic: sound rings on a map. (Lead, unverified.)
 - [ ] 1908 Messina earthquake, Italy: a tsunami of around 12 m followed the quake. Mechanic: climbing water past buildings. (Lead, unverified.)
