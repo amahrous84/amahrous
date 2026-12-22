@@ -1,0 +1,22 @@
+{
+  "slug": "okushiri-1993",
+  "note": "1993 Okushiri tsunami, 31 m run-up. Line 02 reused from taan-fiord-2015.",
+  "voice": "Liam TX3LPaxmHKxFdv7VOQHJ eleven_v4",
+  "segments": [
+    {
+      "text": "Japan, 1993. This tsunami hit the island just five minutes after the quake.",
+      "audio": "pipeline/free/audio/okushiri-1993/01.mp3",
+      "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/pzTTH0VpRG1Td48xLRBJ/BKztBOEjkyjqLVAbuv6C/content.mp3?Expires=1798124400&KeyName=assets-cdn-key-1&Signature=yxxdhIIBpxienUs_RqHsbkzO4Ss="
+    },
+    {
+      "text": "Thirty-one metres. Higher than a ten-floor building.",
+      "audio": "pipeline/free/audio/okushiri-1993/03.mp3",
+      "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/R60XI4YR2mIHKMZXSS4U/C4bZfvrSHZPnH8yDpK7c/content.mp3?Expires=1798124400&KeyName=assets-cdn-key-1&Signature=sB36mgy74caP3hCrn6bADsf43zY="
+    },
+    {
+      "text": "About two hundred and thirty people were killed or went missing.",
+      "audio": "pipeline/free/audio/okushiri-1993/04.mp3",
+      "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/JdbEtgWP0uRIKJmitQtR/nI4nDf4yavA69V5BQcIm/content.mp3?Expires=1798128000&KeyName=assets-cdn-key-1&Signature=pOE5SItpQQ0Pm9dkFyK_S6V8COs="
+    }
+  ]
+}
