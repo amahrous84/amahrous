@@ -324,3 +324,9 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Meiwa 1771 (lhzTcQS5WuQ, deep to Dec 19): 241 views, stayed 50%, avg viewed 72.5%, early relative retention 0.34-0.47, 1 like, 0 shares, 0 comments, search 85% (206 of 241). The feed barely tested it.
 - Four Shorts in a row (Grand Banks, Meiwa, Lisbon, Alaska) got little or no feed test, whatever the layout, so it may be a channel-level slowdown rather than the scene.
 - Changed today: a new front-on town view (the sea rising over a row of buildings with debris on top), a deadly 31 m number, and a title with both numbers ("31 Metres in 5 Minutes").
+
+## 2026-12-23 (Lake Nyos 1986, https://youtu.be/hgMsuWys0lw)
+- Okushiri 1993 (D58Kwkr58gI): 168 views after one day. Better than Alaska (17) and Lisbon (30), still far below the ~1.3K feed test of mid-December.
+- Alaska 1964 (lz9b437nbcE): 37 views after two days; deep analytics not in yet.
+- Lisbon 1755 (DOF5-sywAVk, deep): 29 views, stayed 34%, avg viewed 86%, early relative retention 0.63-0.66 (good), 0 likes, 0 shares, 0 comments, search 59%. Viewers who saw it watched it well; the feed just did not show it.
+- Changed today: a new top-down valley map with a pale gas cloud flowing down to a marked target village, distance counter (0.8 to 10 km).
