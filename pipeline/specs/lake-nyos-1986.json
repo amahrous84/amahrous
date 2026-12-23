@@ -1,0 +1,27 @@
+{
+  "slug": "lake-nyos-1986",
+  "note": "1986 Lake Nyos CO2 cloud, reached Subum about 10 km away.",
+  "voice": "Liam TX3LPaxmHKxFdv7VOQHJ eleven_v4",
+  "segments": [
+    {
+      "text": "Cameroon, 1986. One night, a lake let out a giant cloud of invisible gas.",
+      "audio": "pipeline/free/audio/lake-nyos-1986/01.mp3",
+      "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/zbHPSQy0tjvRuSR6oQDH/syzT8BOnwoJb4LD7n765/content.mp3?Expires=1798210800&KeyName=assets-cdn-key-1&Signature=3JXb8IfEd-lXJ7Z-H1gi0ezGwHI="
+    },
+    {
+      "text": "Guess how far it spread.",
+      "audio": "pipeline/free/audio/lake-nyos-1986/02.mp3",
+      "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/4pcVC2FCvXCNxoHOtuaT/oByHAMRVt6mFjZrOKb6x/content.mp3?Expires=1798210800&KeyName=assets-cdn-key-1&Signature=U32qQRBWv_RiS4UlZCZnQex0rk0="
+    },
+    {
+      "text": "Ten kilometres, all the way to the village of Subum.",
+      "audio": "pipeline/free/audio/lake-nyos-1986/03.mp3",
+      "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/fpwZCEbpJ2afLFaDqwez/5VGCy5giw4NmrX7askSl/content.mp3?Expires=1798210800&KeyName=assets-cdn-key-1&Signature=iskifIQJmTETgSY9CNL73quIPFk="
+    },
+    {
+      "text": "About seventeen hundred people died that night.",
+      "audio": "pipeline/free/audio/lake-nyos-1986/04.mp3",
+      "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/klBj4fo4BzDefHhYDJVb/jUzWxqOroOaUAx9TtCTI/content.mp3?Expires=1798210800&KeyName=assets-cdn-key-1&Signature=O7GS-1NFQukXRgV0ET77T496azA="
+    }
+  ]
+}

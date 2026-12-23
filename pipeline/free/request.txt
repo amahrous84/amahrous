@@ -1,2 +1,2 @@
-pipeline/specs/okushiri-1993.json
-# 2026-12-22
+pipeline/specs/lake-nyos-1986.json
+# 2026-12-23
