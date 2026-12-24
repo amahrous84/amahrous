@@ -1,73 +1,110 @@
 #!/usr/bin/env python3
-"""Code-rendered Short: Mount Tambora, Indonesia, April 1815.
+"""Code-rendered Short: the 1815 Tambora eruption, Sumbawa, Indonesia, heard about 2,000 km away.
 
-One event, one growing measurement: side view of the volcano losing its top. The summit
-drops from about 4,300 m to 2,851 m while a counter climbs in metres of mountain gone;
-Empire State Buildings (443 m to the tip) stack up beside the missing part, and the red
-line at today's height (2,851 m) is on screen from frame 0. Ash shoots up from the vent.
+One event, one growing measurement: a map of Indonesia with sound rings spreading from
+Tambora and a distance counter; the 2,000 km ring (southern Sumatra) is marked from frame 0.
 
-Heights are to scale vertically; the mountain's width is not (it is about 60 km across).
-Not real time. Facts and sources: see the publish entry.
+Facts (two sources each, see the spec description):
+  April 1815, peak about 10 April. Heard on Sumatra: "2,000 km" (The Economist via Rutgers,
+  New World Encyclopedia lead), Raffles' 970 geographical miles (about 1,800 km, SciAm blog),
+  Wikipedia and NWE body "more than 2,600 km" (Trumon, northern Sumatra). The sound was taken
+  for cannon fire (Raffles, quoted by Wikipedia and NWE). At least 10,000 killed directly
+  (Wikipedia, National Geographic, The Diplomat); at least 71,000 in total with famine
+  (Oppenheimer, via Wikipedia and NWE). VEI 7 (Wikipedia, National Geographic).
 
 Usage: python3 pipeline/anim_tambora.py out.mp4 [audio_dir]
        python3 pipeline/anim_tambora.py prefix --still 0 0.5 1 2
 """
-import math, os, random, subprocess, sys
+import math, os, subprocess, sys
+import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
 W, H, FPS = 1080, 1920, 30
 ROOT = os.path.dirname(os.path.abspath(__file__))
 FONT = os.path.join(ROOT, 'fonts', 'Anton-Regular.ttf')
-H0, H1 = 4300.0, 2851.0
-LOST = H0 - H1                              # about 1,450 m
-ESB = 443.0
-CLIMB = float(os.environ.get('CLIMB', '10.0'))
-TOTAL = float(os.environ.get('TOTAL', '19.0'))
-LINE_AT = [float(x) for x in os.environ.get('LINE_AT', '0.1,2.5,9.9,12.4').split(',')]
-AFTER = float(os.environ.get('AFTER', str(LINE_AT[-1] - 0.1)))
-END_Q = TOTAL - 0.7
-YELLOW, RED, WHITE, ORANGE = (255, 225, 90), (235, 45, 45), (255, 255, 255), (255, 150, 50)
-SEA = 1860
-PX_M = (SEA - 700) / H0                     # 4,300 m peak at y = 700
-MX = 470                                    # mountain axis
-ESB_X = 880
-
-random.seed(3)
-PARTS = [(random.uniform(-1, 1), random.uniform(0, 1), random.uniform(0.6, 1.4)) for _ in range(90)]
+TOP_KM = 2000
+CLIMB = float(os.environ.get('CLIMB', '9'))
+TOTAL = float(os.environ.get('TOTAL', '18'))
+LINE_AT = [float(x) for x in os.environ.get('LINE_AT', '0.1,4.5,9,12').split(',')]
+D0 = 200
+YELLOW, RED, WHITE = (255, 225, 90), (230, 40, 40), (255, 255, 255)
+LON0, LAT0 = 93.0, 9.0
+PXKM = 0.36
+KM_DEG = 111.0
+TAMB = (118.0, -8.25)
 
 
-def lost(t):
-    u = min(max(t / CLIMB, 0), 1)
-    return LOST * (0.03 + 0.97 * (1 - (1 - u) ** 1.5))
+def xy(lon, lat):
+    return ((lon - LON0) * KM_DEG * math.cos(math.radians(-4)) * PXKM, 600 + (LAT0 - lat) * KM_DEG * PXKM)
 
 
-def t_of_lost(m):
-    u = 1 - (1 - (m / LOST - 0.03) / 0.97) ** (1 / 1.5)
-    return u * CLIMB
-
-
-def ym(m):
-    return SEA - m * PX_M
+TX, TY = xy(*TAMB)
+ISL = {
+ 'SUMATRA': [(95.3,5.6),(97.5,5.2),(100.3,2.5),(103.8,-1.0),(106.0,-3.0),(105.8,-5.9),(104.5,-5.9),(102.3,-4.0),(100.4,-1.0),(98.7,1.7),(96.0,3.5)],
+ 'JAVA': [(105.2,-6.8),(106.5,-6.0),(108.3,-6.3),(110.4,-6.9),(112.6,-6.9),(114.4,-7.7),(114.6,-8.7),(112.0,-8.3),(110.0,-8.1),(108.0,-7.8),(106.4,-7.4)],
+ 'BALI': [(114.4,-8.1),(115.7,-8.4),(115.2,-8.8)],
+ 'LOMBOK': [(116.0,-8.4),(116.7,-8.3),(116.4,-8.9)],
+ 'SUMBAWA': [(116.8,-8.6),(117.6,-8.1),(118.2,-8.1),(119.1,-8.3),(119.0,-8.8),(117.5,-9.0)],
+ 'FLORES': [(119.8,-8.5),(122.8,-8.2),(122.8,-8.7),(120.0,-8.8)],
+ 'BORNEO': [(109.0,1.5),(109.6,-1.0),(110.3,-3.0),(114.5,-3.8),(116.5,-2.5),(117.6,0.8),(119.0,1.0),(117.8,4.0),(119.2,5.3),(117.0,7.0),(115.3,5.0),(113.0,3.2),(111.0,1.8)],
+ 'SULAWESI': [(119.5,-5.5),(120.4,-5.6),(120.4,-2.6),(121.2,-2.7),(122.9,-4.5),(121.4,-1.9),(123.3,-1.0),(121.0,-0.9),(120.1,0.6),(124.9,1.6),(120.0,1.0),(119.5,-0.5),(118.8,-2.8)],
+ 'MALAYSIA': [(100.4,6.5),(101.3,3.0),(103.4,1.3),(104.2,1.4),(103.4,4.0),(102.3,6.2),(101.0,6.8),(99.5,9.5),(98.5,9.5)],
+ 'AUSTRALIA': [(122,-17),(125,-14.5),(129.5,-14.9),(131,-12.2),(136.8,-12.1),(136,-15),(140,-17.5),(142,-10.7),(146,-18),(150,-30),(114,-30),(113.5,-22)],
+}
+LABELS = {'JAVA': (109.5, -7.4), 'BORNEO': (113.6, 0.5), 'SULAWESI': (121.5, -3.6), 'AUSTRALIA': (127.0, -19.5), 'MALAYSIA': (101.9, 4.4)}
+_sx, _sy = xy(102.0, -3.0)
+_a = math.atan2(_sy - TY, _sx - TX)
+TARGET = (TX + TOP_KM * PXKM * math.cos(_a), TY + TOP_KM * PXKM * math.sin(_a))   # on the 2,000 km ring, in Sumatra
 
 
 def font(size):
     return ImageFont.truetype(FONT, size)
 
 
-def profile(h):
-    """Cone outline (list of points) cut flat at height h, with a crater notch."""
-    half_base = 520
-    top = ym(h)
-    full_top = ym(H0)
-    # cone sides: x offset grows linearly with depth below the original peak
-    k = half_base / (SEA - full_top)
-    w = (top - full_top) * k
-    pts = [(MX - half_base - 40, SEA), (MX - w - 10, top)]
-    if w > 4:
-        dip = min(120, (top - full_top) * 0.35)
-        pts += [(MX - w * 0.7, top + dip * 0.6), (MX, top + dip), (MX + w * 0.7, top + dip * 0.6)]
-    pts += [(MX + w + 10, top), (MX + half_base + 40, SEA)]
-    return pts, top, w
+def km_at(t):
+    u = min(max(t / CLIMB, 0), 1)
+    return D0 + (TOP_KM - D0) * (1 - (1 - u) ** 1.5)
+
+
+def t_of(km):
+    u = 1 - (1 - (km - D0) / (TOP_KM - D0)) ** (1 / 1.5)
+    return u * CLIMB
+
+
+def smooth(poly):
+    pts = [xy(*p) for p in poly]
+    out = []
+    n = len(pts)
+    for i in range(n):
+        a, b = pts[i], pts[(i + 1) % n]
+        for s in np.linspace(0, 1, 6, endpoint=False):
+            out.append((a[0] + (b[0] - a[0]) * s, a[1] + (b[1] - a[1]) * s))
+    return out
+
+
+def base():
+    g = np.linspace(0, 1, H)[:, None]
+    col = np.array([90, 180, 225]) * (1 - g) + np.array([40, 130, 200]) * g
+    img = Image.fromarray(np.repeat(col[:, None, :], W, 1).astype(np.uint8), 'RGB')
+    d = ImageDraw.Draw(img)
+    for k, poly in ISL.items():
+        p = smooth(poly)
+        d.polygon([(x + 6, y + 8) for x, y in p], fill=(30, 100, 150))
+        d.polygon(p, fill=(140, 195, 110), outline=(235, 225, 170))
+        d.line(p + [p[0]], fill=(235, 225, 170), width=5)
+    img = img.filter(ImageFilter.GaussianBlur(1.2))
+    d = ImageDraw.Draw(img)
+    for k, (lo, la) in LABELS.items():
+        x, y = xy(lo, la)
+        f = font(40)
+        w = d.textlength(k, font=f)
+        d.text((x - w / 2, y - 20), k, font=f, fill=(40, 70, 40), stroke_width=0)
+    # top band behind the counter
+    d.rectangle([0, 0, W, 560], fill=(20, 40, 70))
+    return img
+
+
+BASE = base()
 
 
 def text_c(d, y, s, f, fill=WHITE, stroke=7, cx=W / 2):
@@ -83,137 +120,73 @@ def fit(d, s, size, maxw):
     return f
 
 
-def esb_icon(d, x, ybot, scale_h, frac, done_col):
-    """Empire State Building silhouette from ybot up, height scale_h px; fill frac of it."""
-    hh = scale_h
-    parts = [(0.0, 0.62, 44), (0.62, 0.78, 30), (0.78, 0.86, 18), (0.86, 0.92, 9), (0.92, 1.0, 3)]
-    for a, b, half in parts:
-        y0, y1 = ybot - hh * b, ybot - hh * a
-        d.rectangle([x - half, y0, x + half, y1], outline=(255, 255, 255, 200), width=2)
-        cut = ybot - hh + frac * hh          # filled from the top down, like the summit
-        if frac > 0 and cut > y0:
-            d.rectangle([x - half, y0, x + half, min(y1, cut)], fill=done_col)
-
-
 def frame(t):
-    tt = min(t, CLIMB)
-    m = lost(tt)
-    h = H0 - m
-    done = t >= CLIMB
-    img = Image.new('RGBA', (W, H), (0, 0, 0, 255))
-    d = ImageDraw.Draw(img, 'RGBA')
-    # sky gradient, darkening as the ash spreads
-    dark = 0.25 + 0.5 * min(1, t / CLIMB)
-    for y in range(598, H, 6):
-        f = (y - 598) / (H - 598)
-        c = (int((120 + 100 * f) * (1 - dark)), int((150 + 70 * f) * (1 - dark)), int((200 + 20 * f) * (1 - dark)))
-        d.rectangle([0, y, W, y + 6], fill=c + (255,))
-    d.rectangle([0, SEA, W, H], fill=(20, 60, 110, 255))
-
-    # ash column from the current vent (blurred layer)
-    ash = Image.new('RGBA', (W, H), (0, 0, 0, 0))
-    a = ImageDraw.Draw(ash)
-    top = ym(h)
-    for k, (dx, ph, sz) in enumerate(PARTS):
-        u = (ph + t * 0.55 * sz) % 1.0
-        y = top - u * (top - 560)
-        x = MX + dx * (30 + 260 * u) + 25 * math.sin(t * 2 + k)
-        r = (30 + 110 * u) * sz
-        g = int(60 + 60 * (1 - u))
-        a.ellipse([x - r, y - r, x + r, y + r], fill=(g + 20, g, g - 10, int(220 * (1 - u * 0.5))))
-    if not done or t < CLIMB + 3:
-        a.ellipse([MX - 70, top - 60, MX + 70, top + 40], fill=(255, 140, 40, 230))
-    ash = ash.filter(ImageFilter.GaussianBlur(6))
-    img = Image.alpha_composite(img, ash)
-    d = ImageDraw.Draw(img, 'RGBA')
-
-    # the missing top: dashed outline of the original peak
-    pts0, _, _ = profile(H0)
-    pts, top, w = profile(h)
-    full_top = ym(H0)
-    left = [(MX - 10, full_top), (MX - w - 10, top)]
-    right = [(MX + 10, full_top), (MX + w + 10, top)]
-    for (x0, y0), (x1, y1) in (left, right):
-        n = 14
-        for i in range(n):
-            if i % 2:
-                continue
-            fa, fb = i / n, (i + 1) / n
-            d.line([(x0 + (x1 - x0) * fa, y0 + (y1 - y0) * fa), (x0 + (x1 - x0) * fb, y0 + (y1 - y0) * fb)],
-                   fill=(255, 255, 255, 230), width=5)
-    d.text((MX - 150, full_top - 64), 'BEFORE: 4,300 M', font=font(42), fill=WHITE, stroke_width=5, stroke_fill=(0, 0, 0))
-
-    # mountain body
-    d.polygon(pts, fill=(96, 70, 52, 255))
-    d.line(pts, fill=(60, 40, 30, 255), width=6)
-    # glowing lava at the vent
-    if w > 4:
-        d.line([(MX - w * 0.5, top + 20), (MX, top + min(120, (top - full_top) * 0.35) - 4), (MX + w * 0.5, top + 20)],
-               fill=(255, 120, 30, 255) if not done else (200, 80, 30, 255), width=8)
-
-    # target line: today's height, red from frame 0
-    yt = ym(H1)
-    for x in range(0, W - 10, 40):
-        d.line([(x, yt), (x + 24, yt)], fill=RED + (255,) if not done else YELLOW + (255,), width=6)
-    d.text((24, yt + 10), 'TODAY: 2,851 M', font=font(42), fill=RED if not done else YELLOW, stroke_width=5, stroke_fill=(0, 0, 0))
-
-    # Empire State Buildings stacked in the missing band, filling as metres are lost
-    hh = ESB * PX_M
-    d.rounded_rectangle([ESB_X - 70, ym(H0) - 20, ESB_X + 70, yt + 20], 14, fill=(0, 0, 0, 150))
-    for i in range(4):
-        yb = ym(H0) + hh * (i + 1)
-        if yb - hh > yt + 1:
-            break
-        frac = min(max((m - i * ESB) / ESB, 0), 1)
-        # buildings are stacked from the top down, matching the summit being removed from the top
-        esb_icon(d, ESB_X, min(yb, yt), hh if yb <= yt else hh - (yb - yt), frac, ORANGE + (255,))
-    nb = m / ESB
-    s = f'x{nb:.1f}'
-    d.text((ESB_X - d.textlength(s, font=font(46)) / 2, yt + 26), s, font=font(46), fill=ORANGE, stroke_width=5, stroke_fill=(0, 0, 0))
-    d.text((ESB_X - 62, ym(H0) - 72), 'EMPIRE STATE', font=font(30), fill=WHITE, stroke_width=4, stroke_fill=(0, 0, 0))
-
-    d.text((24, SEA + 14), 'MOUNT TAMBORA, INDONESIA', font=font(44), fill=WHITE, stroke_width=5, stroke_fill=(0, 0, 0))
-
-    # top band
-    d.rectangle([0, 0, W, 590], fill=(10, 18, 34, 255))
-    d.rectangle([0, 590, W, 598], fill=ORANGE + (255,))
+    img = BASE.copy().convert('RGBA')
+    km = km_at(min(t, CLIMB))
+    lay = Image.new('RGBA', (W, H), (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    # target ring: 2,000 km, dashed red, from frame 0
+    R = TOP_KM * PXKM
+    for a in np.arange(0, 360, 6):
+        a0, a1 = math.radians(a), math.radians(a + 3.4)
+        d.line([(TX + R * math.cos(a0), TY + R * math.sin(a0)), (TX + R * math.cos(a1), TY + R * math.sin(a1))], fill=RED + (255,), width=7)
+    # sound rings: the leading ring at the counter, older blasts trailing behind
+    r = km * PXKM
+    d.ellipse([TX - r, TY - r, TX + r, TY + r], fill=(255, 240, 160, 40))
+    for k in range(5):
+        rr = r - k * 95 - (t * 160) % 95
+        if rr <= 8:
+            continue
+        a = 255 if k == 0 else int(200 - 35 * k)
+        wdt = 14 if k == 0 else 7
+        d.ellipse([TX - rr, TY - rr, TX + rr, TY + rr], outline=(255, 235, 120, a), width=wdt)
+    img = Image.alpha_composite(img, lay)
     d = ImageDraw.Draw(img)
+    # the volcano
+    pul = 10 * abs(math.sin(t * 7))
+    d.ellipse([TX - 30 - pul, TY - 30 - pul, TX + 30 + pul, TY + 30 + pul], fill=(255, 120, 30))
+    d.ellipse([TX - 14, TY - 14, TX + 14, TY + 14], fill=(255, 240, 140))
+    f = font(44)
+    d.text((TX - 85, TY + 36), 'TAMBORA', font=f, fill=WHITE, stroke_width=5, stroke_fill=(0, 0, 0))
+    # target label
+    reached = t >= CLIMB
+    lab = 'HEARD IN SUMATRA' if reached else 'SUMATRA'
+    tx, ty = TARGET
+    d.ellipse([tx - 16, ty - 16, tx + 16, ty + 16], fill=YELLOW if reached else RED, outline=(0, 0, 0), width=3)
+    d.text((tx - 60, ty + 24), lab, font=font(50), fill=YELLOW if reached else RED, stroke_width=5, stroke_fill=(0, 0, 0))
+    d.text((tx - 60, ty + 80), '2,000 KM AWAY', font=font(40), fill=YELLOW if reached else RED, stroke_width=4, stroke_fill=(0, 0, 0))
+
+    # ---- text
+    s = f'{int(round(km / 10) * 10):,} KM' if not reached else '2,000 KM'
+    text_c(d, 150, s, font(230), fill=YELLOW, stroke=10)
     d.rounded_rectangle([36, 40, 392, 112], 16, fill=RED)
     d.text((56, 48), 'UNREAL BUT TRUE', font=font(46), fill=WHITE)
     tag = 'INDONESIA · 1815'
-    ft = font(46)
-    d.text((W - 36 - d.textlength(tag, font=ft), 50), tag, font=ft, fill=WHITE, stroke_width=4, stroke_fill=(0, 0, 0))
-    s = f'{round(m / 10) * 10:,.0f} M GONE'
-    text_c(d, 128, s, fit(d, s, 220, 1030), fill=ORANGE, stroke=10)
-    s2 = 'OF MOUNTAIN BLOWN OFF THE TOP'
-    text_c(d, 392, s2, fit(d, s2, 52, 1010), fill=WHITE, stroke=6)
-
-    y_cap = 478
-    if t >= END_Q:
-        text_c(d, y_cap, 'WERE YOU RIGHT?', font(80), fill=YELLOW, stroke=8)
-    elif t >= AFTER:
-        text_c(d, y_cap, CAP_AFTER, fit(d, CAP_AFTER, 72, 1010), fill=WHITE, stroke=8)
-    elif done:
-        pop = min(1, (t - CLIMB) / 0.12)
-        text_c(d, y_cap, CAP_DONE, fit(d, CAP_DONE, int(60 + 20 * pop), 1010), fill=YELLOW, stroke=8)
-    elif tt < 2.3:
-        text_c(d, y_cap, 'GUESS: HOW MUCH WAS LOST?', fit(d, 'GUESS: HOW MUCH WAS LOST?', 76, 1010), stroke=8)
-    else:
-        ms = [(t_of_lost(v), f'PAST {v:,} M!') for v in (500, 1000)] + \
-             [(t_of_lost(ESB * k), f'{k} EMPIRE STATE BUILDING' + ('S' if k > 1 else '')) for k in (1, 2, 3)]
-        ms = [x for x in ms if x[0] <= tt]
-        if ms:
-            tp, s = max(ms)
-        if ms and tt - tp < 1.1:
-            pop = min(1, (tt - tp) / 0.12)
-            text_c(d, y_cap, s, fit(d, s, int(60 + 18 * pop), 1010), fill=YELLOW, stroke=8)
+    d.text((W - 36 - d.textlength(tag, font=font(46)), 48), tag, font=font(46), fill=WHITE, stroke_width=4, stroke_fill=(0, 0, 0))
+    tt = min(t, CLIMB)
+    PASS = [('BALI', 330), ('JAVA', 900), ('BORNEO', 1150)]
+    passed = [(t_of(k), n) for n, k in PASS if km >= k]
+    if reached:
+        if t >= LINE_AT[3] - 0.1:
+            cap = 'AT LEAST 10,000 DIED IN THE ERUPTION'
+        elif t >= LINE_AT[2] + 1.6:
+            cap = 'PEOPLE THOUGHT IT WAS CANNON FIRE'
         else:
-            text_c(d, y_cap, 'STILL SHRINKING' + ('...' if int(tt * 2) % 2 else ''), font(64), stroke=8)
+            cap = 'IT WAS HEARD 2,000 KM AWAY'
+        text_c(d, 430, cap, fit(d, cap, 76, 1010), stroke=8)
+        if t >= TOTAL - 0.8:
+            text_c(d, 515, 'WERE YOU RIGHT?', font(64), fill=YELLOW, stroke=7)
+    elif tt < 2.3:
+        cap = 'GUESS: HOW FAR AWAY WAS IT HEARD?'
+        text_c(d, 430, cap, fit(d, cap, 70, 1010), stroke=8)
+    elif passed and tt - passed[-1][0] < 1.4:
+        cap = 'PAST ' + passed[-1][1]
+        pop = min(1, (tt - passed[-1][0]) / 0.12)
+        text_c(d, 440, cap, fit(d, cap, int(58 + 20 * pop), 1010), fill=(130, 240, 150), stroke=8)
+    else:
+        cap = 'THE MOST POWERFUL ERUPTION ON RECORD'
+        text_c(d, 440, cap, fit(d, cap, 64, 1010), stroke=8)
     return img.convert('RGB')
-
-
-CAP_DONE = os.environ.get('CAP_DONE', 'A THIRD OF THE MOUNTAIN, GONE')
-CAP_AFTER = os.environ.get('CAP_AFTER', '1816: THE YEAR WITHOUT A SUMMER')
 
 
 def main():
@@ -224,9 +197,10 @@ def main():
     for i in range(int(TOTAL * FPS)):
         frame(i / FPS).save(f'{tmp}/{i:04d}.png')
     cmd = ['ffmpeg', '-y', '-loglevel', 'error', '-framerate', str(FPS), '-i', f'{tmp}/%04d.png']
+    starts = LINE_AT
     clips = []
     if audio_dir:
-        for j, s in enumerate(LINE_AT, 1):
+        for j, s in enumerate(starts, 1):
             p = os.path.join(audio_dir, f'{j:02d}.mp3')
             if os.path.exists(p):
                 clips.append((p, s))
@@ -234,12 +208,12 @@ def main():
         cmd += ['-i', p]
     if clips:
         parts = ''.join(f'[{k + 1}:a]adelay={int(s * 1000)}|{int(s * 1000)}[a{k}];' for k, (_, s) in enumerate(clips))
-        mx = ''.join(f'[a{k}]' for k in range(len(clips)))
-        cmd += ['-filter_complex', parts + f'{mx}amix=inputs={len(clips)}:normalize=0[aout]',
+        mix = ''.join(f'[a{k}]' for k in range(len(clips)))
+        cmd += ['-filter_complex', parts + f'{mix}amix=inputs={len(clips)}:normalize=0[aout]',
                 '-map', '0:v', '-map', '[aout]', '-c:a', 'aac', '-b:a', '160k', '-t', str(TOTAL)]
     cmd += ['-c:v', 'libx264', '-pix_fmt', 'yuv420p', '-crf', '20', out]
     subprocess.run(cmd, check=True)
-    print('wrote', out, 'milestones', [(v, round(t_of_lost(v), 2)) for v in (500, 1000, ESB, 2 * ESB, 3 * ESB)], 'total', TOTAL)
+    print('wrote', out, 'total', TOTAL)
 
 
 if __name__ == '__main__':

@@ -1,2 +1,2 @@
-pipeline/specs/lake-nyos-1986.json
-# 2026-12-23
+pipeline/specs/tambora-1815.json
+# 2026-12-24

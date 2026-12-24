@@ -1,27 +1,27 @@
 {
- "slug": "tambora-1815",
- "note": "Code-rendered by pipeline/anim_tambora.py; only the voice lines are fetched.",
- "voice": "ElevenLabs Liam (TX3LPaxmHKxFdv7VOQHJ), eleven_v4",
- "segments": [
-  {
-   "text": "This volcano blew its own top off!",
-   "audio": "pipeline/free/audio/tambora-1815/01.mp3",
-   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/4NdA0VIfWhBiJPHMqseL/Jdv67hNTNRazaMnT70c9/content.mp3?Expires=1795798800&KeyName=assets-cdn-key-1&Signature=DXX8kdReMGMjQGbLyA_3o9Fr1SU="
-  },
-  {
-   "text": "In eighteen fifteen, Tambora in Indonesia erupted, and the mountain kept shrinking.",
-   "audio": "pipeline/free/audio/tambora-1815/02.mp3",
-   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/DWatJiijTInLeoAufwk6/cRTDLBoA7ckEs97RWRTc/content.mp3?Expires=1795798800&KeyName=assets-cdn-key-1&Signature=HPOBmIlRKuOsCDlK4si1-BfCQ4g="
-  },
-  {
-   "text": "About fourteen hundred and fifty meters, gone!",
-   "audio": "pipeline/free/audio/tambora-1815/03.mp3",
-   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/J6VO114Jk7ZPHmAoEDLW/uTjTLBMs3pTlrxsuSTQz/content.mp3?Expires=1795798800&KeyName=assets-cdn-key-1&Signature=CMuRcw3MEJAgs6WEQIIx9qQTc2k="
-  },
-  {
-   "text": "Tens of thousands died, and eighteen sixteen became the year without a summer.",
-   "audio": "pipeline/free/audio/tambora-1815/04.mp3",
-   "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/mM5ID0RfuOpOEcGBm5QO/A2ukn4RaAYRKQnE4IXww/content.mp3?Expires=1795798800&KeyName=assets-cdn-key-1&Signature=ysKlduda5Kf-2M_7x56OnnJfyRE="
-  }
- ]
+  "slug": "tambora-1815",
+  "note": "1815 Tambora eruption, heard about 2,000 km away in Sumatra.",
+  "voice": "Liam TX3LPaxmHKxFdv7VOQHJ eleven_v4",
+  "segments": [
+    {
+      "text": "Indonesia, 1815. A volcano called Tambora blew itself apart.",
+      "audio": "pipeline/free/audio/tambora-1815/01.mp3",
+      "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/gLW828XuMRWwj5eQzf4M/oXRsuQT3QFxBTHQdJunB/content.mp3?Expires=1798214400&KeyName=assets-cdn-key-1&Signature=pqe3CrHbClmXEqw7eBfidoy_b2g="
+    },
+    {
+      "text": "Guess how far away people heard it.",
+      "audio": "pipeline/free/audio/tambora-1815/02.mp3",
+      "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/ikgrMY7sskZ6SEMenlty/ORo7gTxs8Dwguw6Xwxe1/content.mp3?Expires=1798214400&KeyName=assets-cdn-key-1&Signature=tCQ_9Mzcfv_Hzhi6Wu_rqLvYU9c="
+    },
+    {
+      "text": "Two thousand kilometres. People that far away thought it was cannon fire.",
+      "audio": "pipeline/free/audio/tambora-1815/03.mp3",
+      "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/AjmhyQ7Qg2AXZUUOiGxr/7viXXzZCXPv9fFyL7pqY/content.mp3?Expires=1798214400&KeyName=assets-cdn-key-1&Signature=Qb2r8XmhqatJPXm7qVITuTGBy5g="
+    },
+    {
+      "text": "At least ten thousand people died in the eruption itself.",
+      "audio": "pipeline/free/audio/tambora-1815/04.mp3",
+      "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/D0EX4e4VVx9kvbcQEeCl/4AfBtUHS1sZSSya7lv7S/content.mp3?Expires=1798214400&KeyName=assets-cdn-key-1&Signature=4_C7K4DHnffgBZwbjQUlzpG-K74="
+    }
+  ]
 }
