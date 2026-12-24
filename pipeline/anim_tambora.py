@@ -169,7 +169,7 @@ def frame(t):
     if reached:
         if t >= LINE_AT[3] - 0.1:
             cap = 'AT LEAST 10,000 DIED IN THE ERUPTION'
-        elif t >= LINE_AT[2] + 1.6:
+        elif t >= LINE_AT[2] + 2.0:
             cap = 'PEOPLE THOUGHT IT WAS CANNON FIRE'
         else:
             cap = 'IT WAS HEARD 2,000 KM AWAY'

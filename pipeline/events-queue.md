@@ -43,6 +43,6 @@ Already done on the channel (do not repeat): Krakatoa (The Loudest Sound in Hist
 - [x] 1964 Good Friday earthquake, Alaska: M9.2, shaking about 4.5 minutes (USGS; Wikipedia 4 min 38 s), 139 died, 124 in tsunamis. Done 2026-12-21: https://youtu.be/lz9b437nbcE
 - [x] 1993 Okushiri tsunami, Japan: run-up 31 m north of Monai (NOAA PMEL; ~30 m J-SHIS, 32 m Wikipedia), waves within about 2-5 minutes, 230 dead or missing. Front-on town view. Published 2026-12-22 https://youtu.be/D58Kwkr58gI
 - [x] 1986 Lake Nyos, Cameroon: CO2 cloud reached Subum about 10 km away (USGS OFR 87-97; Wikipedia says up to 25 km), about 1,700 died (USGS, Wikipedia 1,746). Valley map + distance counter. Published 2026-12-23 https://youtu.be/hgMsuWys0lw
-- [ ] 1815 Tambora eruption: explosions heard roughly 2,000 km away; the next year was the "year without a summer". Mechanic: sound rings on a map. (Lead, unverified.)
+- [x] 1815 Tambora eruption: heard on Sumatra about 2,000 km away (Economist, NWE; Wikipedia more than 2,600 km), taken for cannon fire, at least 10,000 killed directly. Sound-ring map. Published 2026-12-24 https://youtu.be/8GmmrXs2vEw
 - [ ] 1908 Messina earthquake, Italy: a tsunami of around 12 m followed the quake. Mechanic: climbing water past buildings. (Lead, unverified.)
 - [ ] 1998 Papua New Guinea (Aitape) tsunami: waves around 15 m hit a sandbar village minutes after the quake. Mechanic: climbing water. (Lead, unverified.)

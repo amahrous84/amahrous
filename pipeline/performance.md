@@ -330,3 +330,10 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Alaska 1964 (lz9b437nbcE): 37 views after two days; deep analytics not in yet.
 - Lisbon 1755 (DOF5-sywAVk, deep): 29 views, stayed 34%, avg viewed 86%, early relative retention 0.63-0.66 (good), 0 likes, 0 shares, 0 comments, search 59%. Viewers who saw it watched it well; the feed just did not show it.
 - Changed today: a new top-down valley map with a pale gas cloud flowing down to a marked target village, distance counter (0.8 to 10 km).
+
+## 2026-12-24 (Tambora 1815, https://youtu.be/8GmmrXs2vEw)
+- Lake Nyos 1986 (hgMsuWys0lw): 177 views after one day, about the same as Okushiri (168).
+- Okushiri 1993 (D58Kwkr58gI): 240 after two days; deep analytics not in yet.
+- Alaska 1964 (lz9b437nbcE, deep): 17 views, stayed 53%, avg viewed only 28%, no retention curve yet, 0 shares, 0 comments, search 100%. The feed never showed it.
+- Day-one views have settled around 170 to 180 for new layouts too, so the layout is not the cause.
+- Changed today: a sound-ring map (rings spreading from Tambora to a dashed 2,000 km ring marked at Sumatra), with the number in the title.
