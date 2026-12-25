@@ -159,7 +159,7 @@ def frame(t):
         if t >= LINE_AT[3] - 0.1:
             cap = '60,000 TO 120,000 PEOPLE DIED'
         elif t >= LINE_AT[2] + 1.9:
-            cap = 'THEN A 12 M TSUNAMI HIT'
+            cap = 'THEN A TSUNAMI UP TO 12 M HIT'
         else:
             cap = 'OF MESSINA\'S BUILDINGS'
         text_c(d, 440, cap, fit(d, cap, 76, 1010), stroke=8)
