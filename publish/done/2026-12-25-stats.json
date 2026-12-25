@@ -1,0 +1,324 @@
+{
+  "stats": true,
+  "result": {
+    "live": [
+      {
+        "id": "8GmmrXs2vEw",
+        "title": "The 1815 Tambora Eruption: Heard 2,000 km Away",
+        "published": "2026-12-24T14:57:27Z",
+        "viewCount": "247",
+        "likeCount": "1",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "hgMsuWys0lw",
+        "title": "The Lake Nyos Disaster: The Lake That Released a Deadly Gas Cloud",
+        "published": "2026-12-23T15:00:40Z",
+        "viewCount": "211",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "D58Kwkr58gI",
+        "title": "The 1993 Okushiri Tsunami: 31 Metres in 5 Minutes",
+        "published": "2026-12-22T15:08:17Z",
+        "viewCount": "250",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "lz9b437nbcE",
+        "title": "The 1964 Alaska Earthquake: 4.5 Minutes of Shaking",
+        "published": "2026-12-21T14:54:21Z",
+        "viewCount": "41",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "DOF5-sywAVk",
+        "title": "The 1755 Lisbon Earthquake and Tsunami: How High the Sea Came",
+        "published": "2026-12-20T14:53:57Z",
+        "viewCount": "70",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "lhzTcQS5WuQ",
+        "title": "The 1771 Meiwa Tsunami: A 30 m Wave on Ishigaki Island, Japan",
+        "published": "2026-12-19T14:53:05Z",
+        "viewCount": "414",
+        "likeCount": "1",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "3ixr7Yk7Zuc",
+        "title": "The 1929 Grand Banks Earthquake: The Undersea Avalanche That Cut 12 Cables",
+        "published": "2026-12-18T14:55:32Z",
+        "viewCount": "569",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "CLQKJA6W2fI",
+        "title": "The 1934 Tafjord Tsunami: A Rockslide Wave 62 m High in Norway",
+        "published": "2026-12-17T14:55:12Z",
+        "viewCount": "1502",
+        "likeCount": "2",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "r-_oe6WSQF8",
+        "title": "The 2017 Greenland Tsunami: A Landslide Wave Over 90 m High",
+        "published": "2026-12-16T14:53:04Z",
+        "viewCount": "1506",
+        "likeCount": "5",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      },
+      {
+        "id": "tcXBzdFyS0E",
+        "title": "The 1792 Unzen Tsunami: A Volcano Collapse That Made a 57 m Wave",
+        "published": "2026-12-15T14:52:33Z",
+        "viewCount": "75",
+        "likeCount": "0",
+        "dislikeCount": "0",
+        "favoriteCount": "0",
+        "commentCount": "0"
+      }
+    ],
+    "analytics": {
+      "kind": "youtubeAnalytics#resultTable",
+      "columnHeaders": [
+        {
+          "name": "video",
+          "columnType": "DIMENSION",
+          "dataType": "STRING"
+        },
+        {
+          "name": "views",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "engagedViews",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "averageViewPercentage",
+          "columnType": "METRIC",
+          "dataType": "FLOAT"
+        },
+        {
+          "name": "averageViewDuration",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "likes",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "comments",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "shares",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        },
+        {
+          "name": "subscribersGained",
+          "columnType": "METRIC",
+          "dataType": "INTEGER"
+        }
+      ],
+      "rows": [
+        [
+          "GNURULGSy4g",
+          1866,
+          1061,
+          71.36,
+          13,
+          11,
+          0,
+          0,
+          1
+        ],
+        [
+          "UctlyNwyUBU",
+          1764,
+          979,
+          90.23,
+          17,
+          10,
+          0,
+          0,
+          0
+        ],
+        [
+          "-2BXlos5CFg",
+          1675,
+          728,
+          178.35,
+          35,
+          8,
+          0,
+          0,
+          2
+        ],
+        [
+          "CLQKJA6W2fI",
+          1496,
+          819,
+          69.61,
+          13,
+          2,
+          0,
+          0,
+          0
+        ],
+        [
+          "r-_oe6WSQF8",
+          1477,
+          811,
+          71.1,
+          13,
+          5,
+          0,
+          0,
+          2
+        ],
+        [
+          "VfWs4Y0jLwk",
+          1441,
+          696,
+          83.7,
+          15,
+          5,
+          0,
+          0,
+          0
+        ],
+        [
+          "pCEunrf5ZME",
+          768,
+          387,
+          90.62,
+          16,
+          6,
+          0,
+          1,
+          0
+        ],
+        [
+          "3ixr7Yk7Zuc",
+          566,
+          219,
+          56.00000000000001,
+          11,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "lhzTcQS5WuQ",
+          412,
+          204,
+          72.78,
+          13,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "CAt9NMAdDzM",
+          177,
+          86,
+          71.35,
+          12,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          "D58Kwkr58gI",
+          154,
+          46,
+          99.41,
+          17,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "tcXBzdFyS0E",
+          73,
+          32,
+          105.85,
+          19,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "DOF5-sywAVk",
+          59,
+          28,
+          73.1,
+          13,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "XztF9ZDv6UI",
+          55,
+          21,
+          225.42,
+          40,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          "gGCumcxn6k8",
+          43,
+          18,
+          67.12,
+          12,
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    }
+  }
+}
