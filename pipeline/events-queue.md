@@ -46,3 +46,7 @@ Already done on the channel (do not repeat): Krakatoa (The Loudest Sound in Hist
 - [x] 1815 Tambora eruption: heard on Sumatra about 2,000 km away (Economist, NWE; Wikipedia more than 2,600 km), taken for cannon fire, at least 10,000 killed directly. Sound-ring map. Published 2026-12-24 https://youtu.be/8GmmrXs2vEw
 - [x] 1908 Messina earthquake, Italy: at least 90% of Messina's buildings destroyed (Wikipedia 91%, SciAm 90%), tsunami up to 12 m about 10 minutes later (Wikipedia, SRL 2009; SciAm 8 m), 60,000 to 120,000 dead. Collapsing skyline + % counter. Published 2026-12-25 https://youtu.be/a4bFcDowJf4
 - [ ] 1998 Papua New Guinea (Aitape) tsunami: waves around 15 m hit a sandbar village minutes after the quake. Mechanic: climbing water. (Lead, unverified.)
+- [ ] 1970 Huascaran avalanche, Peru: an earthquake loosened ice and rock that buried the town of Yungay in minutes, moving at roughly 300 km/h. Mechanic: speed counter or distance counter down the valley. (Lead, unverified.)
+- [ ] 1991 Pinatubo eruption, Philippines: the ash column rose around 35 km. Mechanic: rising column past aircraft and Everest. (Lead, unverified.)
+- [ ] 1952 Kamchatka earthquake, Russia: a tsunami of around 15-18 m hit Severo-Kurilsk. Mechanic: climbing water past buildings. (Lead, unverified.)
+- [ ] 2010 Eyjafjallajokull eruption, Iceland: about 100,000 flights were cancelled. Mechanic: counter of grounded planes on a Europe map. (Lead, unverified.)
