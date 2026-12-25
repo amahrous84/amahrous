@@ -337,3 +337,9 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Alaska 1964 (lz9b437nbcE, deep): 17 views, stayed 53%, avg viewed only 28%, no retention curve yet, 0 shares, 0 comments, search 100%. The feed never showed it.
 - Day-one views have settled around 170 to 180 for new layouts too, so the layout is not the cause.
 - Changed today: a sound-ring map (rings spreading from Tambora to a dashed 2,000 km ring marked at Sumatra), with the number in the title.
+
+## 2026-12-25 (Messina 1908, https://youtu.be/a4bFcDowJf4)
+- Tambora 1815 (8GmmrXs2vEw): 247 views after one day, the best first day since Tafjord.
+- Lake Nyos 1986 (hgMsuWys0lw): 211 after two days; deep not in yet.
+- Okushiri 1993 (D58Kwkr58gI, deep): 154 views, stayed 30%, avg viewed 99%, early relative retention 0.67-0.71 (above the 0.65 target), 0 likes, 0 shares, 0 comments, search 31%, Shorts feed 69%. Those who stay watch it all; the low stayed % is the swipe-away at the start.
+- Changed today: a new collapsing-skyline layout with a "% of buildings destroyed" counter and bar (first percentage counter), ending with the tsunami at the harbour.
