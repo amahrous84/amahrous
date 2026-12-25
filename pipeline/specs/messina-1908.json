@@ -1,0 +1,27 @@
+{
+  "slug": "messina-1908",
+  "note": "1908 Messina earthquake, about 90% of buildings destroyed.",
+  "voice": "Liam TX3LPaxmHKxFdv7VOQHJ eleven_v4",
+  "segments": [
+    {
+      "text": "Italy, 1908. Just before dawn, an earthquake hit the city of Messina.",
+      "audio": "pipeline/free/audio/messina-1908/01.mp3",
+      "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/lvXX5580IVRG4n3nJAb7/VeDeLY7bJqS4FLlkeMZR/content.mp3?Expires=1798300800&KeyName=assets-cdn-key-1&Signature=93aNf5_Vdneqa3JUT1BIpwooJOI="
+    },
+    {
+      "text": "Guess how much of the city fell.",
+      "audio": "pipeline/free/audio/messina-1908/02.mp3",
+      "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/jcC6O6T1MIyrSILNzo5b/kyIgQ3Wt77MfOXi7ZWD7/content.mp3?Expires=1798300800&KeyName=assets-cdn-key-1&Signature=rrmvBEpPHfeidTADHavMJfBTzYw="
+    },
+    {
+      "text": "Ninety percent of its buildings. Then, ten minutes later, a tsunami hit.",
+      "audio": "pipeline/free/audio/messina-1908/03.mp3",
+      "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/sPcykoy8YB5ifsClcdJW/06h85oNNZ4K4XeqBfB3W/content.mp3?Expires=1798300800&KeyName=assets-cdn-key-1&Signature=O_B_b2yqXuI5QaWOOhrY9b3pnKI="
+    },
+    {
+      "text": "Between sixty thousand and a hundred and twenty thousand people died.",
+      "audio": "pipeline/free/audio/messina-1908/04.mp3",
+      "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/YmEYMZOOamkzknBAIMLE/wLdTnyOl6UOPKuto4TUF/content.mp3?Expires=1798300800&KeyName=assets-cdn-key-1&Signature=VTMoUYn5JvUyAaD3whh6XR4C0ns="
+    }
+  ]
+}
