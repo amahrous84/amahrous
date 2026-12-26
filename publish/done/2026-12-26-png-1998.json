@@ -3,7 +3,21 @@
   "thumbnail": "thumbnails/png-1998.jpg",
   "title": "The 1998 Papua New Guinea Tsunami: A 15 m Wave Hit a Strip of Sand",
   "description": "On 17 July 1998 a magnitude 7.0 earthquake struck off Aitape, Papua New Guinea. Within about 15 to 20 minutes, waves up to about 15 metres high struck the villages on the narrow sand spit between Sissano Lagoon and the sea, with no safe place to flee. Most scientists think an undersea landslide set off by the quake made the waves so high. More than 2,200 people died.\n\nDrawn in code; heights are to scale.\n\nSources:\nNOAA NCEI, On this day: Papua New Guinea tsunami 1998 https://ncei.noaa.gov/news/day-papua-new-guinea-tsunami-1998\nDavies et al., Learning from the Aitape Tsunami (UPNG / NOAA PMEL) https://nctr.pmel.noaa.gov/PNG/Upng/Learned/\nGeist (2000), Origin of the 17 July 1998 Papua New Guinea tsunami, USGS https://www.usgs.gov/publications/origin-17-july-1998-papua-new-guinea-tsunami-earthquake-or-landslide\nGonzalez, Tsunami! (NOAA PMEL) https://pmel.noaa.gov/pubs/outstand/gonz2088/gonz2088.shtml\n\n#tsunami #papuanewguinea #history #shorts",
-  "tags": ["Papua New Guinea tsunami", "1998 tsunami", "Aitape tsunami", "Sissano lagoon", "tsunami", "natural disasters", "history", "unreal but true"],
+  "tags": [
+    "Papua New Guinea tsunami",
+    "1998 tsunami",
+    "Aitape tsunami",
+    "Sissano lagoon",
+    "tsunami",
+    "natural disasters",
+    "history",
+    "unreal but true"
+  ],
   "category_id": "28",
-  "privacy_status": "public"
+  "privacy_status": "public",
+  "result": {
+    "video_id": "riYrQIqLL74",
+    "url": "https://youtu.be/riYrQIqLL74",
+    "thumbnail": "set"
+  }
 }
