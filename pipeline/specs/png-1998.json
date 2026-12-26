@@ -1,0 +1,13 @@
+{
+  "slug": "png-1998",
+  "note": "1998 Papua New Guinea (Aitape/Sissano) tsunami, up to 15 m. Line 02 reused from taan-fiord-2015.",
+  "voice": "Liam TX3LPaxmHKxFdv7VOQHJ eleven_v4",
+  "segments": [
+    {"text": "Papua New Guinea, 1998. A quake hit, and minutes later the sea came for this strip of sand.", "audio": "pipeline/free/audio/png-1998/01.mp3",
+     "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/jgCVZjp1uvjfUv9FM9Se/ozogDUswAvEbYpnVjDjS/content.mp3?Expires=1798387200&KeyName=assets-cdn-key-1&Signature=k67xpChVrbkOA1357taHIh0Fjvk="},
+    {"text": "Fifteen metres. As high as a five-floor building.", "audio": "pipeline/free/audio/png-1998/03.mp3",
+     "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/er0ReuEGCX5iBWj46huc/X7vZbx2lngPwTJjMMsUS/content.mp3?Expires=1798387200&KeyName=assets-cdn-key-1&Signature=K3mkO9n6pHKT54OuhgmSF3R2DqU="},
+    {"text": "More than two thousand two hundred people died.", "audio": "pipeline/free/audio/png-1998/04.mp3",
+     "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/PqQPBhAYVe9pdwljfS2V/e0JPM68YVX5lD31tlcMV/content.mp3?Expires=1798387200&KeyName=assets-cdn-key-1&Signature=ElSUQtAv-udYS6upxHdGNiLiWoo="}
+  ]
+}
