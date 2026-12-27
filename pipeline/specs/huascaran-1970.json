@@ -1,0 +1,13 @@
+{
+  "slug": "huascaran-1970",
+  "note": "1970 Huascaran avalanche that buried Yungay, about 13 km at over 300 km/h.",
+  "voice": "Liam TX3LPaxmHKxFdv7VOQHJ eleven_v4",
+  "segments": [
+    {"text": "Peru, 1970. An earthquake broke ice and rock off the highest mountain in the country.", "audio": "pipeline/free/audio/huascaran-1970/01.mp3",
+     "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/bS8A6ounwmka3ReNhQHA/cB6flmQFnFz1Bl08Rp5Y/content.mp3?Expires=1798473600&KeyName=assets-cdn-key-1&Signature=HDeHcNfit6ovsvljBJc-cxi0yuE="},
+    {"text": "Thirteen kilometres, at over three hundred kilometres an hour, straight into the town of Yungay.", "audio": "pipeline/free/audio/huascaran-1970/02.mp3",
+     "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/3fQ6piXmOg8pj6st5lgm/OxqPX6myFHWEj3ClMS1D/content.mp3?Expires=1798473600&KeyName=assets-cdn-key-1&Signature=xzQzVLoGKzWYijkzO5R0Gs_goF4="},
+    {"text": "About eighteen thousand people in Yungay died.", "audio": "pipeline/free/audio/huascaran-1970/03.mp3",
+     "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/rdNMQtYGFDOloYI4Ytwe/FVHFSq2k7MnfZlw10WWY/content.mp3?Expires=1798473600&KeyName=assets-cdn-key-1&Signature=xTHynTJGtoDGZwFPipygw37BbnI="}
+  ]
+}

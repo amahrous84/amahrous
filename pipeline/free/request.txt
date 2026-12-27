@@ -1,2 +1,2 @@
-pipeline/specs/png-1998.json
-# 2026-12-26
+pipeline/specs/huascaran-1970.json
+# 2026-12-27
