@@ -348,3 +348,8 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Live: Messina 54 views day one (lowest of the new layouts), Tambora 325, Nyos 214, Okushiri 252, Alaska 47, Lisbon 70.
 - Nyos deep (3 days): 166 views, stayed 36%, avg viewed 56%, early relative retention 0.16-0.32 (well below 0.65), 0 shares, 0 comments, search 1% (164 of 166 from the Shorts feed). Tambora deep not reported yet (0 rows, analytics lag).
 - Changed today: new sandbar village scene (stilt houses, palm, lagoon behind, dusk sky) with the front-on rising-water layout, 15 m target, 18.4 s.
+
+## 2026-12-27 (Huascaran 1970 avalanche published, https://youtu.be/UpZnEZrS75Q)
+- Live: PNG 1998 571 views day one (best since Tafjord, sandbar village scene), Messina 71, Tambora 327, Nyos 216.
+- Tambora deep: 206 views, stayed 34%, avg viewed 73%, early relative retention 0.43-0.53 (below 0.65), 0 shares, 0 comments, search 6%. Messina deep not reported yet.
+- Changed today: new side-profile mountain with a km scale along the avalanche path, town ringed in red from frame 0, km counter 1 to 13, 18.2 s.
