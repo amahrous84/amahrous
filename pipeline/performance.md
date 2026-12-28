@@ -353,3 +353,8 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Live: PNG 1998 571 views day one (best since Tafjord, sandbar village scene), Messina 71, Tambora 327, Nyos 216.
 - Tambora deep: 206 views, stayed 34%, avg viewed 73%, early relative retention 0.43-0.53 (below 0.65), 0 shares, 0 comments, search 6%. Messina deep not reported yet.
 - Changed today: new side-profile mountain with a km scale along the avalanche path, town ringed in red from frame 0, km counter 1 to 13, 18.2 s.
+
+## 2026-12-28 (Pinatubo 1991 published, https://youtu.be/6m9m_fPZvoo)
+- Live: Huascaran 874 views day one (best since Karrat), PNG 611, Messina 78, Tambora 329. Two new layouts in a row broke out of the ~170 band.
+- Messina deep: 47 views, stayed 36%, avg viewed 105%, early relative retention 0.52-0.57, 0 shares, 0 comments, search 21%. PNG deep not reported yet.
+- Changed today: new to-scale side view of a rising ash column past Everest, a passenger jet and Concorde, 40 km line from frame 0, 19.2 s.
