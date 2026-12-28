@@ -42,11 +42,11 @@ def y_of(km):
 
 def height(t):
     u = min(max(t / CLIMB, 0), 1)
-    return H0 + (TOP_KM - H0) * (1 - (1 - u) ** 1.6)
+    return H0 + (TOP_KM - H0) * u ** 1.3
 
 
 def t_of(km):
-    return (1 - (1 - (km - H0) / (TOP_KM - H0)) ** (1 / 1.6)) * CLIMB
+    return ((km - H0) / (TOP_KM - H0)) ** (1 / 1.3) * CLIMB
 
 
 def sky():
@@ -158,6 +158,9 @@ def frame(t):
             text_c(d, cy + 90, s2, fit(d, s2, 50, 1010), fill=(220, 220, 220), stroke=6)
         if t >= TOTAL - 0.9:
             text_c(d, cy + 160, 'WERE YOU RIGHT?', font(64), fill=YELLOW, stroke=7)
+    elif tt < 2.2:
+        s = 'GUESS: HOW HIGH DID THE ASH GO?'
+        text_c(d, cy, s, fit(d, s, 70, 1010), stroke=8)
     elif passed and tt - passed[-1][0] < 1.5:
         tp, lab = passed[-1]
         pop = min(1, (tt - tp) / 0.12)
@@ -167,8 +170,9 @@ def frame(t):
         s = 'GUESS: HOW HIGH DID THE ASH GO?'
         text_c(d, cy, s, fit(d, s, 70, 1010), stroke=8)
     else:
-        s = 'STILL RISING'
-        text_c(d, cy, s, font(64), stroke=8)
+        caps = ['INTO THE STRATOSPHERE', 'A TYPHOON HIT AT THE SAME TIME', 'STILL RISING']
+        s = caps[int((tt - 5.3) / 1.2) % 3] if tt > 5.3 else 'STILL RISING'
+        text_c(d, cy, s, fit(d, s, 64, 1010), stroke=8)
     return img.convert('RGB')
 
 
