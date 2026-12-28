@@ -1,0 +1,13 @@
+{
+  "slug": "pinatubo-1991",
+  "note": "1991 Mount Pinatubo eruption, ash column about 40 km.",
+  "voice": "Liam TX3LPaxmHKxFdv7VOQHJ eleven_v4",
+  "segments": [
+    {"text": "Philippines, 1991. Mount Pinatubo blew its top. Guess how high the ash went.", "audio": "pipeline/free/audio/pinatubo-1991/01.mp3",
+     "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/nAsh5OlrKp3A8B2GDCgq/ir548MFqIoPojh8CxxCO/content.mp3?Expires=1798560000&KeyName=assets-cdn-key-1&Signature=ie0BGzd-UrUaKDw3IuYs1q4oWZU="},
+    {"text": "Forty kilometres. About four times higher than passenger jets fly.", "audio": "pipeline/free/audio/pinatubo-1991/02.mp3",
+     "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/SgTlGY0DeWGh14L0uBuj/1OJDYUtagKuQ56dsiZKE/content.mp3?Expires=1798560000&KeyName=assets-cdn-key-1&Signature=px27PcFm0B6qTkWIlfp02h2MpeM="},
+    {"text": "More than eight hundred and forty people died, most when wet ash collapsed their roofs.", "audio": "pipeline/free/audio/pinatubo-1991/03.mp3",
+     "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/4H1BEtRRZRcwzjzG4CaI/folcSyCryD5KIwZJVber/content.mp3?Expires=1798560000&KeyName=assets-cdn-key-1&Signature=Geqt2q39JJ3D5lhlnlO2cbynyXQ="}
+  ]
+}
