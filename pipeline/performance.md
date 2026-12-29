@@ -358,3 +358,8 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Live: Huascaran 874 views day one (best since Karrat), PNG 611, Messina 78, Tambora 329. Two new layouts in a row broke out of the ~170 band.
 - Messina deep: 47 views, stayed 36%, avg viewed 105%, early relative retention 0.52-0.57, 0 shares, 0 comments, search 21%. PNG deep not reported yet.
 - Changed today: new to-scale side view of a rising ash column past Everest, a passenger jet and Concorde, 40 km line from frame 0, 19.2 s.
+
+## 2026-12-29 (Kamchatka 1952 published, https://youtu.be/fHQCK0u1JYI)
+- Live: Pinatubo only 145 views day one, Huascaran 904, PNG 611, Messina 82, Tambora 334.
+- PNG deep: 557 views, stayed 40%, avg viewed 87%, early relative retention 0.58-0.64 (close to 0.65), 0 shares, 0 comments, search 1% (almost all feed). Huascaran deep not reported yet.
+- Changed today: front-on town layout again (as PNG/Okushiri) with the hill of survivors in view and a "secret" story line, target 12 m, 18.3 s.
