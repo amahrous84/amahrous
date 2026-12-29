@@ -1,0 +1,13 @@
+{
+  "slug": "kamchatka-1952",
+  "note": "1952 Kamchatka tsunami at Severo-Kurilsk, second wave at least 12 m.",
+  "voice": "Liam TX3LPaxmHKxFdv7VOQHJ eleven_v4",
+  "segments": [
+    {"text": "Soviet Union, 1952. A huge earthquake hit, and the people of this town ran to the hills.", "audio": "pipeline/free/audio/kamchatka-1952/01.mp3",
+     "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/0b8KxHpI5s3ne3lScm1f/SY9BZpSZofWI0YPGqy2z/content.mp3?Expires=1798646400&KeyName=assets-cdn-key-1&Signature=SxgCcH-K8b3eBH11KYcMdAkj5ak="},
+    {"text": "Then many came back home. The second wave was at least twelve metres high.", "audio": "pipeline/free/audio/kamchatka-1952/02.mp3",
+     "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/w2GpUYQbqz73MFfVhhM8/PtlMAszQ5vrQ0vDvp53M/content.mp3?Expires=1798646400&KeyName=assets-cdn-key-1&Signature=XjEPKZRHRzBMQZZUc61TRftXMIU="},
+    {"text": "Two thousand three hundred and thirty-six people died, and the Soviet press never reported it.", "audio": "pipeline/free/audio/kamchatka-1952/03.mp3",
+     "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/4stEcDadoUaqDO4jQYQF/nQNsLMfSeAAt03i4Fbl7/content.mp3?Expires=1798646400&KeyName=assets-cdn-key-1&Signature=P1ZzmhH_qARKYkygPaFQaMhO2dQ="}
+  ]
+}

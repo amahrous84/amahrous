@@ -1,2 +1,2 @@
-pipeline/specs/pinatubo-1991.json
-# 2026-12-28
+pipeline/specs/kamchatka-1952.json
+# 2026-12-29
