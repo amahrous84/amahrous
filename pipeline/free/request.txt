@@ -1,2 +1,2 @@
-pipeline/specs/kamchatka-1952.json
-# 2026-12-29
+pipeline/specs/eyjafjalla-2010.json
+# 2026-12-30

@@ -1,0 +1,13 @@
+{
+  "slug": "eyjafjalla-2010",
+  "note": "2010 Eyjafjallajokull ash cloud, about 100,000 flights cancelled in a week.",
+  "voice": "Liam TX3LPaxmHKxFdv7VOQHJ eleven_v4",
+  "segments": [
+    {"text": "Iceland, 2010. A volcano blew ash over Europe, and the planes stopped. Guess how many flights were cancelled.", "audio": "pipeline/free/audio/eyjafjalla-2010/01.mp3",
+     "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/FnoTcdzACEjetkutcLdX/sQ84S3YJh9rkjIt1nCY7/content.mp3?Expires=1798732800&KeyName=assets-cdn-key-1&Signature=ia3aVYwWDLyWevL7PuxwToGoRy0="},
+    {"text": "About one hundred thousand flights, in roughly one week.", "audio": "pipeline/free/audio/eyjafjalla-2010/02.mp3",
+     "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/TcsEfDMfQIX4gNhHB2Wa/LoD14QBR87NWZsixtgA9/content.mp3?Expires=1798732800&KeyName=assets-cdn-key-1&Signature=QIBigp0mbNJ374ckfbRKKPykMl4="},
+    {"text": "Around seven million passengers were stranded.", "audio": "pipeline/free/audio/eyjafjalla-2010/03.mp3",
+     "audio_url": "https://elevenlabsusercontent.com/database/workspace/409d57212dff4b2a9ce418fb773ffc78/content_generation/M1bekJO1IREHIVovUff4/NRXUd9XVmsJNZY2qN1xU/content.mp3?Expires=1798732800&KeyName=assets-cdn-key-1&Signature=pYnOnJy12g9nXzWD4-rqn_hu16A="}
+  ]
+}
