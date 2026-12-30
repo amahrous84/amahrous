@@ -3,7 +3,21 @@
   "thumbnail": "thumbnails/eyjafjalla-2010.jpg",
   "title": "The 2010 Iceland Volcano Ash Cloud: 100,000 Flights Cancelled",
   "description": "In April 2010 the Eyjafjallajokull volcano in Iceland sent an ash cloud over Europe. Over 300 airports closed, and about 100,000 flights were cancelled in roughly one week (14-21 April). Around 7 million passengers were stranded.\n\nDrawn in code; each plane stands for 1,000 flights.\n\nSources:\nUSGS, Ash clouds and air routes: Eyjafjallajokull https://volcanoes.usgs.gov/volcanic_ash/ash_clouds_air_routes_eyjafjallajokull.html\nGuinness World Records, Biggest climatic disruption to air travel https://www.guinnessworldrecords.com/world-records/biggest-climatic-disruption-to-air-travel-\nWikipedia, Air travel disruption after the 2010 Eyjafjallajokull eruption https://en.wikipedia.org/wiki/Air_travel_disruption_after_the_2010_Eyjafjallaj%C3%B6kull_eruption\n\n#volcano #iceland #history #shorts",
-  "tags": ["Eyjafjallajokull", "Iceland volcano 2010", "ash cloud", "flights cancelled", "volcano", "aviation", "history", "unreal but true"],
+  "tags": [
+    "Eyjafjallajokull",
+    "Iceland volcano 2010",
+    "ash cloud",
+    "flights cancelled",
+    "volcano",
+    "aviation",
+    "history",
+    "unreal but true"
+  ],
   "category_id": "28",
-  "privacy_status": "public"
+  "privacy_status": "public",
+  "result": {
+    "video_id": "tGKM33R7nX0",
+    "url": "https://youtu.be/tGKM33R7nX0",
+    "thumbnail": "set"
+  }
 }
