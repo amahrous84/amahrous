@@ -363,3 +363,8 @@ One block per daily run: date, stats read, what won or flopped, why today's topi
 - Live: Pinatubo only 145 views day one, Huascaran 904, PNG 611, Messina 82, Tambora 334.
 - PNG deep: 557 views, stayed 40%, avg viewed 87%, early relative retention 0.58-0.64 (close to 0.65), 0 shares, 0 comments, search 1% (almost all feed). Huascaran deep not reported yet.
 - Changed today: front-on town layout again (as PNG/Okushiri) with the hill of survivors in view and a "secret" story line, target 12 m, 18.3 s.
+
+## 2026-12-30 (Eyjafjallajokull 2010 published, https://youtu.be/tGKM33R7nX0)
+- Live: Kamchatka 317 views day one, Pinatubo 196, Huascaran 925, PNG 617, Messina 83.
+- Huascaran deep: 857 views, stayed 39%, avg viewed 62%, early relative retention 0.33-0.46 (low despite the views), 0 shares, 0 comments, search 3%. Pinatubo deep not reported yet.
+- Changed today: new plane-grid layout (100 planes turning red under an ash cloud), counter to 100,000, 18 s. Queue was empty after this, so five new leads were added.
